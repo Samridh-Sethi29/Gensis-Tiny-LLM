@@ -1,0 +1,31 @@
+{
+  "timestamp_utc": "2026-12-19T16:12:25.831042+00:00",
+  "os": "Windows-10-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python_version": "3.11.8 (tags/v3.11.8:db85d51, Feb  6 2024, 22:03:32) [MSC v.1937 64 bit (AMD64)]",
+  "logical_cpus": 16,
+  "ram_total_gib": 15.68,
+  "gpu": {
+    "available": false,
+    "device_count": 0,
+    "devices": [],
+    "cuda_version": null
+  },
+  "packages": {
+    "torch": "NOT_INSTALLED",
+    "transformers": "NOT_INSTALLED",
+    "peft": "NOT_INSTALLED",
+    "datasets": "NOT_INSTALLED",
+    "accelerate": "NOT_INSTALLED",
+    "huggingface-hub": "NOT_INSTALLED",
+    "safetensors": "NOT_INSTALLED",
+    "sentencepiece": "NOT_INSTALLED",
+    "pyyaml": "NOT_INSTALLED",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "tqdm": "NOT_INSTALLED",
+    "psutil": "5.9.8"
+  },
+  "ram_available_gib": 2.21
+}

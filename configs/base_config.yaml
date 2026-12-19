@@ -1,0 +1,42 @@
+# Single source of truth for reproducible Week 1 defaults.
+# IMPORTANT: Obtain organizer approval for the exact model_revision BEFORE training.
+
+project: "genesis-2.0-neutron-star"
+seed: 42
+
+candidate_model:
+  model_id: "HuggingFaceTB/SmolLM2-135M"
+  model_revision: "PENDING_APPROVAL_AND_PINNED_SHA"
+  approved: false
+
+generation:
+  do_sample: false        # Greedy decoding for deterministic baseline/eval comparisons
+  temperature: 0.0
+  max_new_tokens: 64
+
+training_defaults:
+  method: "lora"          # "lora" or "full"
+  epochs: 1
+  batch_size: 4
+  grad_accum_steps: 4
+  learning_rate: 2.0e-4
+  max_seq_len: 512
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+token_budgets:
+  # Whole-event non-transferable limits (confirm final official values with organizers)
+  student_A: 10000000
+  student_B: 15000000
+  student_C: 35000000
+  teacher_total_io: 2000000
+
+deployment_limits:
+  max_parameters: 500000000
+  # Poster says 350 MB / 1.5 GiB; Week 1 PDF says 600 MB / 1.75 GiB.
+  safe_max_storage_bytes: 350000000
+  pdf_max_storage_bytes: 600000000
+  safe_max_ram_mib: 1536
+  pdf_max_ram_mib: 1792

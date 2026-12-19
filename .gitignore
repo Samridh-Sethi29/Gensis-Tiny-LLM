@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Datasets (keep only official releases locally; do NOT commit raw corpora)
+data/dataset_a/*
+data/dataset_b/*
+data/dataset_c/*
+!data/dataset_a/README.md
+!data/dataset_b/README.md
+!data/dataset_c/README.md
+
+# Model outputs, checkpoints, adapters, quantized artifacts
+outputs/student_a/*
+outputs/student_b/*
+outputs/student_c/*
+!outputs/student_a/README.md
+!outputs/student_b/README.md
+!outputs/student_c/README.md
+
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+*.ckpt
+
+# Local Hugging Face cache
+.cache/
+hf_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
