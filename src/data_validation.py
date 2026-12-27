@@ -119,6 +119,13 @@ EXPECTED_SCHEMAS: dict[tuple[str, str], list[str]] = {
         "answer",
         "long_answer",
     ],
+    ("elsewhere_atlas", "corpus"): ["id", "text"],
+    ("elsewhere_atlas", "practice"): [
+        "question_id",
+        "question",
+        "expected_answer",
+        "accepted_answers",
+    ],
 }
 
 HTML_OR_XML_TAG_RE = re.compile(r"</?[a-zA-Z][a-zA-Z0-9_-]*(?:\s+[^>]*)?/?>")

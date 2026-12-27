@@ -10,9 +10,9 @@
 
 | Dataset | Repository / Source | Revision (SHA) | Status | Total Records / Scope |
 | :--- | :--- | :--- | :--- | :--- |
-| **Dataset A — FictionalQA** | [`jwkirchenbauer/fictionalqa`](https://huggingface.co/datasets/jwkirchenbauer/fictionalqa) | `131cb74fdc3e601b5e896ed768ad9852ea35a8f9` | Inspected & Preprocessed | 8 configs (100 events, 1,500 fictions, 7,500 QA rows) |
-| **Dataset B — RepLiQA** | [`ServiceNow/repliqa`](https://huggingface.co/datasets/ServiceNow/repliqa) | `bc880adc948fd3a70d5f8b2b3a1d1ee90d820dbd` | Inspected & Preprocessed | 5 splits (89,770 QA rows across 17,954 unique docs) |
-| **Dataset C — Genesis Knowledge Corpus** | Not yet released | N/A | `UNRELEASED` | Do not download or substitute |
+| **Dataset A — FictionalQA** | [`jwkirchenbauer/fictionalqa`](https://huggingface.co/datasets/jwkirchenbauer/fictionalqa) | `131cb74fdc3e601b5e896ed768ad9852ea35a8f9` | Inspected & Preprocessed (Week 1) | 8 configs (100 events, 1,500 fictions, 7,500 QA rows) |
+| **Dataset B — RepLiQA** | [`ServiceNow/repliqa`](https://huggingface.co/datasets/ServiceNow/repliqa) | `bc880adc948fd3a70d5f8b2b3a1d1ee90d820dbd` | Week 2 Rule: **`repliqa_0` ONLY** | `repliqa_0`: 17,955 QA rows / 3,591 unique docs (`repliqa_1..4` excluded from new training) |
+| **Dataset C — The Elsewhere Atlas** | [`aayush-decoder/elsewhere-atlas`](https://huggingface.co/datasets/aayush-decoder/elsewhere-atlas) | `bd3c73996a32b8da0d136e2117def52665621cdd` | **Integrated & Preprocessed (Week 2)** | `corpus`: 90,111 train passages; `practice`: 500 eval-only questions |
 
 ---
 
@@ -159,3 +159,15 @@ Each official split is stored as a Parquet file (`default` configuration). Every
 | **A. Raw Text (CPT)** | FictionalQA `fictions` (1,500 docs) + RepLiQA unique `repliqa_documents` (17,954 docs) | Full narrative context, dates, entities, styles, nuances | **High if using `joined_qa` (5x) or raw RepLiQA QA rows (5x)**; mitigated by deduplicating to `fictions` and `repliqa_documents` | In FictionalQA, 15 docs share an `event_id`; splitting by `fiction_id` leaks facts into eval | **Pros:** Natural pretraining signal, no QA format bias. **Cons:** Model may memorize style instead of recalling exact facts under CPU constraints. |
 | **B. Structured Facts** | FictionalQA `fictsheets` (100 sheets: entities, events, locations, times, reasons) & `seeds` (100) | Compact, high-density canonical facts per event | Repeated **75x** in `joined_qa`; must read from `fictsheets` directly (1x) | Sharing `event_id` facts between train and eval compromises blind recall evaluation | **Pros:** Tiny token budget, high fact density for <=500M models. **Cons:** Not available in RepLiQA; artificial format may hurt natural QA phrasing. |
 | **C. Question-Answer Examples (SFT)** | FictionalQA `fict_qa` (7,500 rows; 1,797 unique roots) & RepLiQA `repliqa_qa` (89,770 rows; ~18,630 unanswerable) | Direct question-to-answer mapping, span grounding, refusal behavior on unanswerables | **76%** of `fict_qa` rows are `exact`/`similar` duplicates across styles (`5,703 / 7,500`) | **Critical Rule Check Required:** Do NOT assume existing QA pairs are allowed as SFT training data—confirm organizer train/eval split rules first | **Pros:** Teaches exact answer format and unanswerable abstention. **Cons:** Risk of overfitting to QA surface templates or violating evaluation rules. |
+
+---
+
+## 5. Dataset C: The Elsewhere Atlas (`aayush-decoder/elsewhere-atlas`) — Week 2 Addition
+
+See the full schema audit, SHA-256 verification, style composition, and strict train/eval separation policy in [reports/dataset_c_analysis.md](dataset_c_analysis.md) and machine-readable stats in [reports/dataset_c_stats.json](dataset_c_stats.json).
+
+- **Revision:** `bd3c73996a32b8da0d136e2117def52665621cdd`
+- **`corpus` (`train_corpus`):** `90,111` passages (`id`, `text`), `0` duplicates, `0` nulls, `0` anomalies; `9,059` structured fact sheets + `81,052` natural prose passages (`9.30 MB` text / `1.42M` words).
+- **`practice` (`eval_only_practice`):** `500` questions (`question_id`, `question`, `expected_answer`, `accepted_answers`), `50` `UNKNOWN` (`10.0%`). Strictly excluded from training and teacher generation.
+- **Official scorer:** `data/raw/elsewhere_atlas/score.py` (SHA-256 verified).
+- **Updated RepLiQA rule for Week 2:** Use **ONLY `repliqa_0`** (`17,955` QA rows / `3,591` unique docs) for all new training runs; `repliqa_1..4` are excluded going forward.

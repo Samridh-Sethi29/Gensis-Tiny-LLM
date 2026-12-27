@@ -1,32 +1,14 @@
-<<<<<<< HEAD
-# Core ML & inference stack for Genesis 2.0 Neutron Star
-# After installing into .venv, freeze exact resolved versions with:
-#   pip freeze > requirements.lock.txt
-# Minimum compatible bounds (tested target: Python 3.11)
+# Neutron Star — CPU-Only Data Processing Environment (.venv)
+# Python 3.12+ (kept separate from CUDA training dependencies in requirements-train.txt)
 
-torch>=2.2.0
-transformers>=4.45.0
-peft>=0.13.0
 datasets>=3.0.0
-accelerate>=0.34.0
 huggingface-hub>=0.25.0
-safetensors>=0.4.5
-sentencepiece>=0.2.0
-pyyaml>=6.0.1
 pandas>=2.2.0
+pyarrow>=17.0.0
 numpy>=1.26.0
+matplotlib>=3.9.0
 tqdm>=4.66.0
+PyYAML>=6.0.1
 psutil>=5.9.8
-=======
-# Neutron Star — Week 1 Dataset Inspection & Preprocessing
-# Python 3.12.10 (CPU-only data processing environment; no PyTorch/CUDA installed)
-datasets==5.2.0
-huggingface_hub==2.8.0
-pandas==3.1.2
-pyarrow==26.0.1
-numpy==2.5.5
-matplotlib==3.11.2
-tqdm==4.70.2
-PyYAML==6.0.5
-pytest==9.2.0
->>>>>>> origin/week-1
+pytest>=8.0.0
+requests>=2.31.0

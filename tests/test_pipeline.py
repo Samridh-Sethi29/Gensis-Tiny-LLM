@@ -13,6 +13,8 @@ from src.data_validation import (
     validate_stream,
 )
 from src.preprocessing import (
+    preprocess_elsewhere_corpus_record,
+    preprocess_elsewhere_practice_record,
     preprocess_fictionalqa_record,
     preprocess_repliqa_document_record,
     preprocess_repliqa_qa_record,
@@ -218,4 +220,38 @@ def test_streaming_parquet_writer_empty_and_nonempty_lists(tmp_path) -> None:
     import pyarrow.parquet as pq
     tbl = pq.read_table(out_file)
     assert tbl.num_rows == 3
+
+
+def test_elsewhere_atlas_schema_and_train_eval_separation() -> None:
+    assert EXPECTED_SCHEMAS[("elsewhere_atlas", "corpus")] == ["id", "text"]
+    assert EXPECTED_SCHEMAS[("elsewhere_atlas", "practice")] == [
+        "question_id",
+        "question",
+        "expected_answer",
+        "accepted_answers",
+    ]
+
+    corpus_rec = preprocess_elsewhere_corpus_record(
+        {"id": "D000001", "text": "Alice \u2014 birthplace: Atlantis."},
+        repo_id="aayush-decoder/elsewhere-atlas",
+        revision="bd3c73996a32b8da0d136e2117def52665621cdd",
+    )
+    assert corpus_rec["usage_role"] == "train_corpus"
+    assert corpus_rec["style_bucket"] == "structured_fact_sheet"
+    assert corpus_rec["raw_text"] == corpus_rec["clean_text"]
+    assert corpus_rec["id"] == "D000001"
+
+    practice_rec = preprocess_elsewhere_practice_record(
+        {
+            "question_id": "Q0001",
+            "question": "Where was Bob born?",
+            "expected_answer": "UNKNOWN",
+            "accepted_answers": ["UNKNOWN"],
+        },
+        repo_id="aayush-decoder/elsewhere-atlas",
+        revision="bd3c73996a32b8da0d136e2117def52665621cdd",
+    )
+    assert practice_rec["usage_role"] == "eval_only_practice"
+    assert practice_rec["is_unanswerable"] is True
+    assert practice_rec["accepted_answers"] == ["UNKNOWN"]
 

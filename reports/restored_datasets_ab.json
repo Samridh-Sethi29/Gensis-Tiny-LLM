@@ -1,0 +1,45 @@
+{
+  "fictionalqa": {
+    "seeds": {
+      "rows": 100,
+      "schema_valid": true,
+      "duplicate_primary_ids": 0,
+      "output": "data\\processed\\fictionalqa\\seeds.parquet"
+    },
+    "fictsheets": {
+      "rows": 100,
+      "schema_valid": true,
+      "duplicate_primary_ids": 0,
+      "output": "data\\processed\\fictionalqa\\fictsheets.parquet"
+    },
+    "fictions": {
+      "rows": 1500,
+      "schema_valid": true,
+      "duplicate_primary_ids": 0,
+      "output": "data\\processed\\fictionalqa\\fictions.parquet"
+    },
+    "fict_qa": {
+      "rows": 7500,
+      "schema_valid": true,
+      "duplicate_primary_ids": 0,
+      "output": "data\\processed\\fictionalqa\\fict_qa.parquet"
+    }
+  },
+  "repliqa_0": {
+    "split": "repliqa_0",
+    "excluded_splits": [
+      "repliqa_1",
+      "repliqa_2",
+      "repliqa_3",
+      "repliqa_4"
+    ],
+    "schema_valid": true,
+    "unique_documents": 3591,
+    "qa_rows": 17955,
+    "parent_text_mismatches": 0,
+    "unanswerable_flagged_total": 3787,
+    "explicit_unanswerable": 3778,
+    "documents_output": "data\\processed\\repliqa\\repliqa_0_documents.parquet",
+    "qa_output": "data\\processed\\repliqa\\repliqa_0_qa.parquet"
+  }
+}

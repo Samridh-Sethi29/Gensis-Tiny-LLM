@@ -211,3 +211,64 @@ def preprocess_repliqa_document_record(
         "quality_flags": sorted(set(quality_flags)),
         "transforms_applied": sorted(set(applied)),
     }
+
+
+def preprocess_elsewhere_corpus_record(
+    row: dict[str, Any],
+    repo_id: str,
+    revision: str,
+    pp_config: PreprocessingConfig | None = None,
+) -> dict[str, Any]:
+    """Transform an Elsewhere Atlas `corpus` record non-destructively for training.
+
+    Marks `usage_role='train_corpus'` so downstream pipelines can enforce strict
+    separation from `practice` evaluation questions.
+    """
+    raw_text = row.get("text")
+    clean_text, applied = normalize_text(raw_text, pp_config)
+    quality_flags = [
+        f"text:{flag}" for flag in detect_text_anomalies(raw_text)
+    ]
+    is_structured = " \u2014 " in (raw_text or "")
+    return {
+        "source_repo": repo_id,
+        "source_revision": revision,
+        "source_config": "corpus",
+        "source_split": "train",
+        "usage_role": "train_corpus",
+        "id": row["id"],
+        "raw_text": raw_text,
+        "clean_text": clean_text,
+        "style_bucket": "structured_fact_sheet" if is_structured else "natural_prose",
+        "char_length_raw": len(raw_text or ""),
+        "char_length_clean": len(clean_text or ""),
+        "word_count_clean": len((clean_text or "").split()),
+        "quality_flags": sorted(set(quality_flags)),
+        "transforms_applied": sorted(set(applied)),
+    }
+
+
+def preprocess_elsewhere_practice_record(
+    row: dict[str, Any],
+    repo_id: str,
+    revision: str,
+) -> dict[str, Any]:
+    """Normalize metadata for an Elsewhere Atlas `practice` record (EVAL ONLY).
+
+    Marks `usage_role='eval_only_practice'`. Never feed these records into
+    student training or teacher prompt generation.
+    """
+    expected = str(row.get("expected_answer", ""))
+    accepted = [str(a) for a in (row.get("accepted_answers") or [])]
+    return {
+        "source_repo": repo_id,
+        "source_revision": revision,
+        "source_config": "practice",
+        "source_split": "validation",
+        "usage_role": "eval_only_practice",
+        "question_id": row["question_id"],
+        "question": row["question"],
+        "expected_answer": expected,
+        "accepted_answers": accepted,
+        "is_unanswerable": expected.strip().upper() == "UNKNOWN",
+    }

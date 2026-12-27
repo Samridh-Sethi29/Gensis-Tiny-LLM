@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-27T16:47:54Z",
+  "python_version": "3.12.10",
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "transformers": "5.27.1",
+    "datasets": "5.2.0",
+    "accelerate": "1.16.0",
+    "trl": "1.20.0",
+    "peft": "0.22.0",
+    "safetensors": "0.8.0"
+  },
+  "cuda_available": true,
+  "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "vram_free_mib": 5080.0,
+  "vram_total_mib": 6140.5,
+  "bf16_supported": true,
+  "selected_precision": "bfloat16",
+  "cuda_matmul_test_passed": true,
+  "ram_total_gib": 15.61,
+  "ram_avail_gib": 0.77,
+  "ram_used_pct": 95.0,
+  "ram_sufficient_for_model_load": false,
+  "min_recommended_ram_gib": 3.0,
+  "model_weights_downloaded": false,
+  "stop_reason": "Available system RAM (0.77 GiB) < 3.0 GiB safety threshold AND organizer checkpoint approval still PENDING_PROVISIONAL."
+}

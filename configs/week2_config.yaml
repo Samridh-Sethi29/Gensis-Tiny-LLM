@@ -1,0 +1,112 @@
+# Neutron Star — Week 2 Configuration (Single Source of Truth)
+# Supersedes conflicting Week 1 token-budget and Dataset C status entries.
+
+project:
+  name: "Neutron Star"
+  phase: "Week 2 - Knowledge Acquisition"
+  random_seed: 42
+
+rules_week2:
+  # Week 2 lifted training-budget caps:
+  student_training_token_limit: null
+  teacher_training_token_limit: null
+  gpu_training_time_limit: null
+  teacher_generated_token_limit: null
+  teacher_parameter_cap: null
+  # Hard deployment caps remain strictly enforced:
+  max_student_parameters: 500000000      # Including unmerged LoRA adapters
+  max_quantized_model_bytes: 600000000   # <= 600 MB GGUF/ONNX
+  max_peak_cpu_ram_gib: 1.75             # <= 1,792 MiB incl. adapters, cache & runtime
+  inference_mode: "cpu_only_offline_closed_book"
+  rag_or_retrieval_allowed: false
+  outside_training_data_allowed: false
+  private_apis_allowed: false
+
+inference_spec:
+  cpu_only: true
+  offline: true
+  threads: 4
+  context_length: 1024
+  do_sample: false        # Greedy decoding
+  temperature: 0.0
+  max_new_tokens: 64
+  timeout_sec_per_question: 30
+  prompt_template: >-
+    Use only learned knowledge. Answer concisely. Give all requested names separated
+    by semicolons. Correct false claims with the recorded value. If unsure or the
+    information is missing, reply UNKNOWN.
+    Question: {question}
+    Answer:
+
+scoring:
+  correct_accepted: 1.0
+  unknown_on_answerable: 0.0
+  wrong_on_answerable: -0.125
+  unknown_on_unanswerable: 1.0
+  other_on_unanswerable: -0.125
+  exact_abstention_string: "UNKNOWN"
+  official_scorer_dataset_c: "data/raw/elsewhere_atlas/score.py"
+
+question_type_mix:
+  direct_recall: 0.30
+  paraphrased_recall: 0.25
+  reverse_recall: 0.15
+  two_hop_reasoning: 0.10
+  false_premise_correction: 0.10
+  missing_information: 0.10
+
+datasets:
+  dataset_a_fictionalqa:
+    repo_id: "jwkirchenbauer/fictionalqa"
+    revision: "131cb74fdc3e601b5e896ed768ad9852ea35a8f9"
+    canonical_configs:
+      - "seeds"
+      - "fictsheets"
+      - "fictions"
+      - "fict_qa"
+    student: "student_a"
+    note: "Do not blindly merge derived configs (joined_qa, blind/informed attempts, mcq)."
+
+  dataset_b_repliqa:
+    repo_id: "ServiceNow/repliqa"
+    revision: "bc880adc948fd3a70d5f8b2b3a1d1ee90d820dbd"
+    allowed_splits_for_new_training:
+      - "repliqa_0"
+    disallowed_splits_for_new_training:
+      - "repliqa_1"
+      - "repliqa_2"
+      - "repliqa_3"
+      - "repliqa_4"
+    student: "student_b"
+    note: "Week 2 rule: train ONLY on repliqa_0 going forward. Preserve document_id deduplication."
+
+  dataset_c_elsewhere_atlas:
+    repo_id: "aayush-decoder/elsewhere-atlas"
+    revision: "bd3c73996a32b8da0d136e2117def52665621cdd"
+    train_config: "corpus"
+    train_file: "data/train.parquet"
+    train_sha256: "404e214fc129792b0b3d496c195d719d5226bb8d496b7a181f56490fd9b10bde"
+    eval_only_config: "practice"
+    eval_only_file: "data/validation.parquet"
+    eval_only_sha256: "6613093540d0bff8e02a21f516185ed20286d09b8b99ea0a0b02cf0fd59152fd"
+    scorer_file: "score.py"
+    scorer_sha256: "c08ee1a448a0412bc2d589973a4d165af3b398fa118cb016e9e216d8e309c680"
+    student: "student_c"
+    note: "NEVER train on practice or use it to generate teacher prompts/examples."
+
+candidate_student:
+  recommended: "HuggingFaceTB/SmolLM2-360M-Instruct"
+  revision: "a10cc1512eabd3dde888204e902eca88bddb4951"
+  fallback: "HuggingFaceTB/SmolLM2-135M-Instruct"
+  fallback_revision: "12fd25f77366fa6b3b4b768ec3050bf629380bac"
+  approved: false
+  note: "Confirm exact model revision approval before starting training."
+
+paths:
+  raw_elsewhere_dir: "data/raw/elsewhere_atlas"
+  processed_elsewhere_dir: "data/processed/elsewhere_atlas"
+  samples_dir: "data/samples"
+  models_dir: "models"
+  results_dir: "results"
+  logs_dir: "logs"
+  reports_dir: "reports"

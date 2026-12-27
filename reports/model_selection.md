@@ -1,86 +1,85 @@
-# Neutron Star — Stage A: Candidate Model Comparison & Selection Report
+# Neutron Star — Week 2: Model Selection & Hardware Readiness Report
 
-**Date (UTC):** `2026-12-17`  
-**Status:** `AWAITING ORGANIZER / MENTOR APPROVAL` (No model weights downloaded; no training started)  
-**Recommended Pilot Candidate:** `HuggingFaceTB/SmolLM2-360M-Instruct` (revision `a10cc1512eabd3dde888204e902eca88bddb4951`)
+**Updated (UTC):** `2026-12-27` (Week 2 update — supersedes Week 1 token-budget table)  
+**Status:** `PROVISIONAL SELECTION — PENDING ORGANIZER APPROVAL` (Technical selection is NOT organizer approval; verify approval & >= 3.0 GiB free RAM before downloading weights or launching training.)  
+**Provisional Student Checkpoint (all 3 independent students):** `HuggingFaceTB/SmolLM2-360M-Instruct` (revision `a10cc1512eabd3dde888204e902eca88bddb4951`)  
+**Lightweight Fallback:** `HuggingFaceTB/SmolLM2-135M-Instruct` (revision `12fd25f77366fa6b3b4b768ec3050bf629380bac`)
 
 ---
 
-## 1. Hard Project Constraints
+## 1. Week 2 Constraint Check (Superseding Week 1 Limits)
 
-| Constraint | Requirement | Why It Matters for Model Selection |
+| Constraint | Week 2 Rule | Impact on Model Selection |
 | :--- | :--- | :--- |
-| **Parameter Cap** | $\le 500{,}000{,}000$ learned parameters (including LoRA/adapters) | Models near 500M can breach the cap once LoRA layers are added. |
-| **Quantized Model Size** | $\le 600\text{ MB}$ per quantized GGUF or ONNX student | Base model size + quantization overhead must comfortably stay under 600 MB. |
-| **Inference Environment** | CPU-only, offline, no RAG/retrieval, $\le 1.75\text{ GiB}$ peak RAM | Smaller architectures and compact vocabularies leave safer KV-cache and runtime headroom. |
-| **Student Token Budget** | Dataset A: `10M`, Dataset B: `15M`, Dataset C: `35M` (whole-event) | Includes prompts, targets, repeated epochs, and failed runs. |
-| **Teacher Token Budget** | Up to `2M` total input + output tokens per team | Zero teacher tokens needed for Stage A or the initial `fict_qa` SFT pilot. |
+| **Student training tokens** | **No limit** (was 10M / 15M / 35M in Week 1) | Can run full multi-epoch CPT/SFT and fair controlled comparisons |
+| **Teacher training / generated tokens** | **No limit** | Teacher-assisted SFT is unconstrained on token volume |
+| **GPU training time** | **No limit** | Local RTX 4050, Colab, or Kaggle all allowed |
+| **Teacher parameter cap** | **No cap** | Any permitted teacher may be used offline to generate/verify training data |
+| **Student learned parameters** | **≤ 500,000,000 (incl. unmerged adapters)** | Still hard-blocks `Qwen2.5-0.5B` with all-linear LoRA `r ≥ 16` |
+| **Quantized GGUF/ONNX size** | **≤ 600 MB** (`600,000,000` bytes) | Must comfortably stay under 600 MB after export |
+| **Peak CPU inference RAM** | **≤ 1.75 GiB** (`1,792` MiB) | Includes adapters, KV cache, and runtime |
+| **Inference mode** | **CPU-only, offline, closed-book** | 4 threads, 1,024 ctx, greedy decoding, max 64 tokens, 30s timeout |
 
 ---
 
-## 2. Candidate Comparison (Verified via HF Hub Metadata, Zero Weights Downloaded)
+## 2. Candidate Student Comparison (Verified HF Metadata)
 
-All metadata below was collected directly from Hugging Face Hub `model_info`, `config.json`, `tokenizer_config.json`, and `generation_config.json` without downloading `.safetensors` or `.bin` weights.
-
-| Metric | `SmolLM2-135M` | `SmolLM2-135M-Instruct` | `SmolLM2-360M` | `SmolLM2-360M-Instruct` *(Recommended)* | `Qwen2.5-0.5B` | `Qwen2.5-0.5B-Instruct` |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **HF Repo ID** | `HuggingFaceTB/SmolLM2-135M` | `HuggingFaceTB/SmolLM2-135M-Instruct` | `HuggingFaceTB/SmolLM2-360M` | `HuggingFaceTB/SmolLM2-360M-Instruct` | `Qwen/Qwen2.5-0.5B` | `Qwen/Qwen2.5-0.5B-Instruct` |
-| **Revision (SHA)** | `93efa2f097d58c2a74874c7e644dbc9b0cee75a2` | `12fd25f77366fa6b3b4b768ec3050bf629380bac` | `f8027fd0eaeea54caa13c31d31b9fdc459c38b49` | `a10cc1512eabd3dde888204e902eca88bddb4951` | `060db6499f32faf8b98477b0a26969ef7d8b9987` | `7ae557604adf67be50417f59c2c2f167def9a775` |
-| **License** | `apache-2.0` | `apache-2.0` | `apache-2.0` | `apache-2.0` | `apache-2.0` | `apache-2.0` |
-| **Architecture** | `LlamaForCausalLM` (`llama`) | `LlamaForCausalLM` (`llama`) | `LlamaForCausalLM` (`llama`) | `LlamaForCausalLM` (`llama`) | `Qwen2ForCausalLM` (`qwen2`) | `Qwen2ForCausalLM` (`qwen2`) |
-| **Base / Instruct** | Base | Instruction-tuned | Base | Instruction-tuned | Base | Instruction-tuned |
-| **Exact Base Params** | `134,515,008` | `134,515,008` | `361,821,120` | `361,821,120` | `494,032,768` | `494,032,768` |
-| **Layers / Hidden / MLP** | 30 / 576 / 1536 | 30 / 576 / 1536 | 32 / 960 / 2560 | 32 / 960 / 2560 | 24 / 896 / 4864 | 24 / 896 / 4864 |
-| **Attention Heads (Q / KV)** | 9 / 3 (GQA) | 9 / 3 (GQA) | 15 / 5 (GQA) | 15 / 5 (GQA) | 14 / 2 (GQA) | 14 / 2 (GQA) |
-| **Vocab Size** | `49,152` | `49,152` | `49,152` | `49,152` | `151,936` | `151,936` |
-| **Tied Word Embeddings** | `true` | `true` | `true` | `true` | `true` | `true` |
-| **Context Length** | `8,192` | `8,192` | `8,192` | `8,192` | `32,768` | `32,768` |
-| **Native Dtype / Safetensors** | `bfloat16` (`256.60 MiB`) | `bfloat16` (`256.60 MiB`) | `bfloat16` (`690.15 MiB`) | `bfloat16` (`690.15 MiB`) | `bfloat16` (`942.32 MiB`) | `bfloat16` (`942.32 MiB`) |
-| **Tokenizer Class** | `GPT2Tokenizer` | `GPT2Tokenizer` | `GPT2Tokenizer` | `GPT2Tokenizer` | `Qwen2Tokenizer` | `Qwen2Tokenizer` |
-| **Chat Template** | No (`pad_token=null`) | Yes (`<\|im_start\|>` / `<\|im_end\|>`) | No (`pad_token=null`) | Yes (`<\|im_start\|>` / `<\|im_end\|>`) | Yes (tool/chat) | Yes (`<\|im_start\|>` / `<\|im_end\|>`) |
-| **Published ONNX Sizes** | Not published | `int8`: 137.1 MB, `q4`: 182.1 MB | Not published | `int8`: 364.6 MB, `q4`: 387.9 MB | Not published | Not published |
+| Metric | `SmolLM2-135M-Instruct` | `SmolLM2-360M-Instruct` *(Recommended)* | `Qwen2.5-0.5B-Instruct` |
+| :--- | :--- | :--- | :--- |
+| **HF Repo ID** | `HuggingFaceTB/SmolLM2-135M-Instruct` | `HuggingFaceTB/SmolLM2-360M-Instruct` | `Qwen/Qwen2.5-0.5B-Instruct` |
+| **Revision (SHA)** | `12fd25f77366fa6b3b4b768ec3050bf629380bac` | `a10cc1512eabd3dde888204e902eca88bddb4951` | `7ae557604adf67be50417f59c2c2f167def9a775` |
+| **License** | `apache-2.0` | `apache-2.0` | `apache-2.0` |
+| **Architecture** | `LlamaForCausalLM` | `LlamaForCausalLM` | `Qwen2ForCausalLM` |
+| **Exact Base Params** | `134,515,008` | `361,821,120` | `494,032,768` |
+| **Layers / Hidden / MLP** | 30 / 576 / 1536 | 32 / 960 / 2560 | 24 / 896 / 4864 |
+| **Heads (Q / KV)** | 9 / 3 (GQA) | 15 / 5 (GQA) | 14 / 2 (GQA) |
+| **Vocab Size** | `49,152` | `49,152` | `151,936` |
+| **Context Length** | `8,192` | `8,192` | `32,768` |
+| **BF16 Weights Size** | `256.60 MiB` | `690.15 MiB` | `942.32 MiB` |
+| **Chat Template** | Yes (`<\|im_start\|>` / `<\|im_end\|>`) | Yes (`<\|im_start\|>` / `<\|im_end\|>`) | Yes (`<\|im_start\|>` / `<\|im_end\|>`) |
+| **Published ONNX Sizes** | `int8`: 137.1 MB, `q4`: 182.1 MB | `int8`: 364.6 MB, `q4`: 387.9 MB | Not published |
+| **PEFT / LoRA Support** | Native (`llama` projections) | Native (`llama` projections) | Native (`qwen2` projections) |
 
 ---
 
-## 3. Exact Parameter Budget Analysis (Base + LoRA Adapters vs. 500M Limit)
+## 3. Exact Base + LoRA Parameter Budget vs 500M Limit
 
-For Llama/Qwen2 architectures, each transformer layer has 7 linear projections eligible for LoRA:
-- Attention: `q_proj`, `k_proj`, `v_proj`, `o_proj`
-- MLP (SwiGLU): `gate_proj`, `up_proj`, `down_proj`
+Eligible linear projections (7 per layer): `q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj`.
 
-For a linear layer $W \in \mathbb{R}^{d_{\text{out}} \times d_{\text{in}}}$, adding LoRA of rank $r$ adds $r \cdot (d_{\text{in}} + d_{\text{out}})$ trainable parameters.
+| Model | Base Params | + Attn LoRA (`r=8`) | + All-Linear LoRA (`r=8`) | + All-Linear LoRA (`r=16`) | Verdict |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| **`SmolLM2-135M-Instruct`** | `134,515,008` | `135,436,608` | `136,957,248` | `139,399,488` | **Safe** (~361M margin) |
+| **`SmolLM2-360M-Instruct`** | `361,821,120` | `363,459,520` | `366,162,880` | `370,504,640` | **Safe** (~130M margin at `r=16`) |
+| **`Qwen2.5-0.5B-Instruct`** | `494,032,768` | `495,114,112` | `498,431,872` | **`502,830,976`** | **Risky (`r=16` EXCEEDS 500M!)** |
 
-| Candidate Family | Base Params | LoRA Attn-Only ($r=8$) | Total (Attn $r=8$) | LoRA All-Linear ($r=8$) | Total (All $r=8$) | Remaining Budget ($r=8$ All) | LoRA All-Linear ($r=16$) | Total (All $r=16$) | Fits 500M? |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **SmolLM2-135M (-Instruct)** | `134,515,008` | `921,600` | `135,436,608` | `2,442,240` | `136,957,248` | `+363,042,752` | `4,884,480` | `139,399,488` | **Yes (huge margin)** |
-| **SmolLM2-360M (-Instruct)** | `361,821,120` | `1,638,400` | `363,459,520` | `4,341,760` | `366,162,880` | **`+133,837,120`** | `8,683,520` | `370,504,640` | **Yes (~134M margin)** |
-| **Qwen2.5-0.5B (-Instruct)** | `494,032,768` | `1,081,344` | `495,114,112` | `4,399,104` | `498,431,872` | `+1,568,128` | `8,798,208` | **`502,830,976`** | **Risky (`r=16` EXCEEDS 500M)** |
-
-### Key Takeaways on Parameter Budget
-1. **Why not `Qwen2.5-0.5B` / `Qwen2.5-0.5B-Instruct` by default:** Its `494,032,768` base parameter count leaves only `5.97M` parameters of headroom. With all-linear LoRA at `r=8`, it sits at `498.43M` (`99.69%` of the cap), and increasing LoRA rank to `r=16` (`502.83M`) **violates the 500M limit**. Its `151,936`-token vocabulary also consumes `136.1M` parameters just in `embed_tokens`, and its `942 MiB` BF16 size requires aggressive 4-bit quantization to stay comfortably under 600 MB.
-2. **Why `SmolLM2-360M-Instruct` over `SmolLM2-360M` (base):** Both share identical weights count (`361.82M`) and `LlamaForCausalLM` architecture (`q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj`). However, `SmolLM2-360M-Instruct` already has a verified ChatML template (`<|im_start|>`/`<|im_end|>`, `pad_token_id=2`) and instruction-following alignment—critical for Stage C zero-shot baseline evaluation (`UNKNOWN` abstention and false-premise correction) and Stage D/E SFT without inventing custom chat tokens.
-3. **Why `SmolLM2-360M-Instruct` over `SmolLM2-135M-Instruct`:** At `361.8M` parameters, it provides ~2.7× the parametric capacity of 135M to store new fictional facts while still leaving `133.8M` parameter headroom under `500M`, fitting easily on the RTX 4050 (`~0.67 GiB` BF16 weights + `~66 MiB` LoRA/optimizer states), and offering official `INT8` (`364.6 MB`) / `Q4` (`387.9 MB`) ONNX artifacts well under `600 MB`. (`SmolLM2-135M-Instruct` remains an ideal fallback if speed/memory becomes constrained.)
+*Note:* Merging LoRA weights back into the base model before quantization removes the extra adapter parameter count, **but** the Week 2 rule explicitly counts unmerged adapters against the 500M cap. `SmolLM2-360M-Instruct` stays safely below 500M whether merged or unmerged (even at `r=16` or `r=32`), and has verified ONNX `int8`/`q4` sizes well under `600 MB`.
 
 ---
 
-## 4. Compatibility Summary (Transformers, PEFT, GPU & CPU Inference)
+## 4. Why One Shared Original Checkpoint (`SmolLM2-360M-Instruct`)?
 
-- **Transformers & PEFT:** Uses standard `LlamaForCausalLM` (`transformers` native) and `GPT2Tokenizer` (no `trust_remote_code=True` needed). Standard LoRA target modules: `["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]` (or attention-only `["q_proj", "k_proj", "v_proj", "o_proj"]` for ultra-light runs).
-- **6 GB VRAM Training Feasibility:** Base BF16 weights occupy `~0.67 GiB` (`690.15 MiB` on disk). With `r=8` LoRA (`~16.6 MiB` FP32 weights + `~16.6 MiB` grads + `~33.1 MiB` AdamW states = `~66 MiB`), `per_device_train_batch_size=1`, gradient checkpointing if needed, and `max_seq_length` around `512`, estimated peak training VRAM is well within the RTX 4050's `5,920 MiB` free VRAM.
-- **CPU Offline Inference:** Official `onnx/model_int8.onnx` (`364.56 MB`) and `onnx/model_q4.onnx` (`387.94 MB`) verify that quantized `SmolLM2-360M-Instruct` sits well under both the `600 MB` storage cap and `1.75 GiB` peak CPU inference RAM cap.
+Using the **same untouched original checkpoint** for all three independent students gives us:
+1. **Fair cross-dataset comparison** — differences in accuracy reflect the dataset and training method, not different base architectures.
+2. **Maximum safe parametric capacity** — `2.7×` more capacity than `135M` for memorizing fictional entities and multi-hop facts, without breaching the 500M cap or 600 MB export cap.
+3. **Zero cross-dataset contamination** — each student starts from a fresh copy of the untouched base checkpoint (`student_a` = FictionalQA only, `student_b` = RepLiQA `repliqa_0` only, `student_c` = Elsewhere Atlas `corpus` only). No weights, adapters, or examples are ever shared.
 
 ---
 
-## 5. Mentor / Organizer Approval Checklist (Blocking Gate)
+## 5. Live Hardware Audit (2026-12-27)
 
-Before downloading checkpoint weights, creating `.train-venv`, or starting baseline/SFT runs, please confirm approval on:
+| Resource | Measured Value | Status & Operational Guidance |
+| :--- | :--- | :--- |
+| **GPU** | `NVIDIA GeForce RTX 4050 Laptop GPU` | `6,141 MiB` total VRAM, `0 MiB` used (idle) |
+| **System RAM** | `15.61 GiB` total / **`2.58 GiB` free (`83.5%` load)** | Improved vs Week 1 (`1.92 GiB`), still close to 3 GiB safety margin — close extra browser tabs/apps before large training runs |
+| **CPU** | `12` logical cores | Good for 4-thread CPU-only eval & tokenization |
+| **Disk (`C:\`)** | `202.02 GiB` free / `475.28 GiB` total | Ample space for `.train-venv`, HF cache, and student checkpoints |
+| **Python Environment** | Global `Python 3.12.10` (`pandas`, `pyarrow`, `numpy`, `matplotlib`, `pytest`, `requests`) | **Missing** `datasets`, `huggingface_hub`, `torch`, `transformers`, `trl`, `peft`, `accelerate` — create `.train-venv` from `requirements-train.txt` before training |
 
-1. **Approved Student Checkpoint & Exact Revision:**
-   - Recommended: `HuggingFaceTB/SmolLM2-360M-Instruct` at commit `a10cc1512eabd3dde888204e902eca88bddb4951` (Apache-2.0).
-   - Confirm whether `Instruct` variants are permitted as the starting student checkpoint for the event, or if a base checkpoint (`HuggingFaceTB/SmolLM2-360M` at `f8027fd0eaeea54caa13c31d31b9fdc459c38b49`) is required.
-2. **GPU Training Permission:** Confirm that GPU-assisted LoRA training on the local NVIDIA RTX 4050 Laptop GPU is permitted by event rules (even though final evaluation inference is CPU-only offline).
-3. **Evaluation Scoring Rule Clarification (Negation / Unknown / False-Premise):** Confirm the formal Week 1 scoring criteria for:
-   - `UNKNOWN` responses (exact `"UNKNOWN"` string vs equivalent abstention phrasing such as `"The information is not provided"`).
-   - `FALSE-PREMISE CORRECTION` (whether stating `"UNKNOWN"` when a premise is false is accepted or only an explicit factual correction receives full credit).
-   - Negation handling in short factual answers.
-4. **FictionalQA `fict_qa` Pilot Usage:** Confirm using a small verified subset (`128–256` examples) of existing `fict_qa` pairs for the Week 1 pilot while keeping all practice evaluation questions strictly disjoint (by `event_id` or held-out unseen questions—confirming organizer preference).
+---
+
+## 6. Approval Gate Before Training
+
+Confirm before downloading weights and launching training:
+1. Exact checkpoint & revision: `HuggingFaceTB/SmolLM2-360M-Instruct` (`a10cc1512eabd3dde888204e902eca88bddb4951`) — approved for all three students?
+2. Training precision: `BF16` LoRA on local RTX 4050 (with `gradient_checkpointing=True`, `per_device_train_batch_size=1`–`2`, `grad_accum` as needed, sequential student runs).
+3. Fallback: If RAM/VRAM becomes tight during experiments, step down to `SmolLM2-135M-Instruct` (`12fd25f77366fa6b3b4b768ec3050bf629380bac`).

@@ -22,7 +22,9 @@ from huggingface_hub import HfApi
 
 FICTIONALQA_REPO = "jwkirchenbauer/fictionalqa"
 REPLIQA_REPO = "ServiceNow/repliqa"
-GENESIS_STATUS = "UNRELEASED"
+ELSEWHERE_ATLAS_REPO = "aayush-decoder/elsewhere-atlas"
+ELSEWHERE_ATLAS_REVISION = "bd3c73996a32b8da0d136e2117def52665621cdd"
+GENESIS_STATUS = "RELEASED_AS_ELSEWHERE_ATLAS"
 
 
 @dataclass(frozen=True)

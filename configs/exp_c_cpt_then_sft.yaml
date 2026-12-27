@@ -1,0 +1,81 @@
+# Dataset C — Experiment B: CPT -> SFT (Controlled Comparison Treatment)
+# Starts from the SAME untouched provisional student checkpoint, runs Continued Pretraining (CPT)
+# on the raw Elsewhere Atlas `corpus` (90,111 passages), saves the CPT-only intermediate checkpoint
+# for diagnostic evaluation, and then runs SFT with IDENTICAL data, template, and hyperparameters
+# as Experiment A (`exp_c_direct_sft.yaml`).
+#
+# NOTE: Total compute/tokens are intentionally NOT claimed equal — Experiment B includes an extra CPT stage.
+
+experiment:
+  name: "exp_c_cpt_then_sft"
+  dataset: "dataset_c_elsewhere_atlas"
+  method: "cpt_then_sft_lora"
+  controlled_pair: "exp_c_direct_sft"
+  seed: 42
+
+model:
+  repo_id: "HuggingFaceTB/SmolLM2-360M-Instruct"
+  revision: "a10cc1512eabd3dde888204e902eca88bddb4951"
+  organizer_approval_status: "PENDING_PROVISIONAL"
+  dtype: "bfloat16"
+  max_parameters_including_adapters: 500000000
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]
+  expected_trainable_params: 8683520
+  expected_total_params_unmerged: 370504640
+
+stages:
+  cpt:
+    enabled: true
+    train_file: "data/training/dataset_c/cpt_corpus.jsonl"
+    text_field: "text"
+    max_seq_len: 256
+    num_train_epochs: 1
+    per_device_train_batch_size: 2
+    gradient_accumulation_steps: 8   # Effective batch size = 16
+    learning_rate: 1.0e-4
+    lr_scheduler_type: "cosine"
+    warmup_ratio: 0.05
+    weight_decay: 0.01
+    gradient_checkpointing: true
+    bf16: true
+    logging_steps: 50
+    save_strategy: "epoch"
+    output_dir: "models/student_c/exp_b_cpt_only"
+    diagnostic_eval_preds: "results/student_c/exp_b_cpt_only_preds.jsonl"
+    diagnostic_eval_score: "results/student_c/exp_b_cpt_only_score.json"
+
+  # IDENTICAL SFT configuration to Experiment A (`configs/exp_c_direct_sft.yaml`):
+  sft:
+    enabled: true
+    train_file: "data/training/dataset_c/sft_verified_qa.jsonl"
+    use_chat_template: true
+    max_seq_len: 256
+    num_train_epochs: 1
+    per_device_train_batch_size: 2
+    gradient_accumulation_steps: 8   # Effective batch size = 16
+    learning_rate: 2.0e-4
+    lr_scheduler_type: "cosine"
+    warmup_ratio: 0.05
+    weight_decay: 0.01
+    gradient_checkpointing: true
+    bf16: true
+    logging_steps: 25
+    save_strategy: "epoch"
+    output_dir: "models/student_c/exp_b_cpt_then_sft"
+
+evaluation:
+  eval_file: "data/processed/elsewhere_atlas/practice_eval_only.parquet"
+  official_scorer: "data/raw/elsewhere_atlas/score.py"
+  predictions_out: "results/student_c/exp_b_cpt_then_sft_preds.jsonl"
+  summary_out: "results/student_c/exp_b_cpt_then_sft_score.json"
+  do_sample: false
+  temperature: 0.0
+  max_new_tokens: 64
+  context_length: 1024
+  cpu_threads: 4
+  timeout_sec_per_question: 30

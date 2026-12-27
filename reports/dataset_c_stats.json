@@ -1,0 +1,68 @@
+{
+  "repo_id": "aayush-decoder/elsewhere-atlas",
+  "revision": "bd3c73996a32b8da0d136e2117def52665621cdd",
+  "sha256_verified": {
+    "data/train.parquet": "404e214fc129792b0b3d496c195d719d5226bb8d496b7a181f56490fd9b10bde",
+    "data/validation.parquet": "6613093540d0bff8e02a21f516185ed20286d09b8b99ea0a0b02cf0fd59152fd",
+    "score.py": "c08ee1a448a0412bc2d589973a4d165af3b398fa118cb016e9e216d8e309c680"
+  },
+  "corpus": {
+    "usage_role": "train_corpus",
+    "output_parquet": "data\\processed\\elsewhere_atlas\\corpus.parquet",
+    "sample_jsonl": "data\\samples\\elsewhere_atlas_corpus_sample.jsonl",
+    "validation": {
+      "dataset_name": "elsewhere_atlas",
+      "config_or_split": "corpus",
+      "schema_valid": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "total_records": 90111,
+      "null_counts": {},
+      "empty_counts": {},
+      "exact_duplicate_records": 0,
+      "duplicate_primary_ids": 0,
+      "expected_repeated_parent_ids": {},
+      "parent_text_mismatches": 0,
+      "anomaly_counts": {},
+      "anomaly_samples": [],
+      "unanswerable_counts": {}
+    },
+    "style_bucket_counts": {
+      "structured_fact_sheet": 9059,
+      "natural_prose": 81052
+    },
+    "transforms_applied_counts": {},
+    "total_chars_raw": 9295436,
+    "total_chars_clean": 9295436,
+    "total_words_clean": 1417796
+  },
+  "practice": {
+    "usage_role": "eval_only_practice",
+    "output_parquet": "data\\processed\\elsewhere_atlas\\practice_eval_only.parquet",
+    "validation": {
+      "dataset_name": "elsewhere_atlas",
+      "config_or_split": "practice",
+      "schema_valid": true,
+      "missing_columns": [],
+      "extra_columns": [],
+      "total_records": 500,
+      "null_counts": {},
+      "empty_counts": {},
+      "exact_duplicate_records": 0,
+      "duplicate_primary_ids": 0,
+      "expected_repeated_parent_ids": {},
+      "parent_text_mismatches": 0,
+      "anomaly_counts": {},
+      "anomaly_samples": [],
+      "unanswerable_counts": {}
+    },
+    "unanswerable_count": 50,
+    "answerable_count": 450,
+    "accepted_answers_multiplicity": {
+      "1": 434,
+      "2": 53,
+      "4": 13
+    },
+    "leakage_guard": "No practice questions or answers written to samples or training data."
+  }
+}
