@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python
 __pycache__/
 *.py[cod]
@@ -46,3 +47,35 @@ hf_cache/
 # OS files
 .DS_Store
 Thumbs.db
+=======
+# Python virtual environments
+.venv/
+.train-venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large data, model checkpoints & Hugging Face caches
+data/raw/
+data/processed/
+.cache/
+*.parquet
+*.arrow
+*.safetensors
+*.bin
+*.gguf
+*.onnx
+adapters/
+checkpoints/
+
+# Keep small inspection samples & directory placeholders
+!data/samples/
+!data/samples/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Pytest / tooling
+.pytest_cache/
+.ipynb_checkpoints/
+>>>>>>> origin/week-1
