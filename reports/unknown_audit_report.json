@@ -1,0 +1,134 @@
+{
+  "schema_types_defined": 12,
+  "typed_entities": 2997,
+  "untyped_entities_skipped": 0,
+  "entity_type_counts": {
+    "person": 699,
+    "instrument": 300,
+    "city": 400,
+    "organization": 398,
+    "book": 250,
+    "tradition": 80,
+    "region": 150,
+    "landmark": 250,
+    "expedition": 200,
+    "dish": 120,
+    "country": 50,
+    "festival": 100
+  },
+  "counts": {
+    "total_candidates_evaluated": 5994,
+    "accepted_verified_unknown": 5725,
+    "rejected_prose_same_subject_cue": 269
+  },
+  "accepted_count": 5725,
+  "rejected_samples": [
+    {
+      "entity": "Agnipraia",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D001473",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Agniserra",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D060738",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Agniverh Science Council",
+      "entity_type": "organization",
+      "attribute": "latest prize year",
+      "evidence_doc_id": "D075258",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Akamar",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D084609",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Akamata",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D046306",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Akaswarna",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D088339",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Akayasn",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D010080",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Altoike",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D077948",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Altonuma",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D031206",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Ana Bisht",
+      "entity_type": "person",
+      "attribute": "latest prize year",
+      "evidence_doc_id": "D066780",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Aoinadi",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D078754",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Aoiporto",
+      "entity_type": "country",
+      "attribute": "annual celebration month",
+      "evidence_doc_id": "D013676",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Astalagoa",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D002083",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Astasol",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D044896",
+      "reason": "rejected_prose_same_subject_cue"
+    },
+    {
+      "entity": "Azulhama",
+      "entity_type": "city",
+      "attribute": "archive city",
+      "evidence_doc_id": "D073029",
+      "reason": "rejected_prose_same_subject_cue"
+    }
+  ],
+  "ambiguous_samples": [],
+  "policy": "Only attributes in the entity's exact 12-type schema that are absent from ALL structured sheets for that entity AND absent from subject-aligned prose sentences across all 90,111 corpus passages are retained as UNKNOWN."
+}

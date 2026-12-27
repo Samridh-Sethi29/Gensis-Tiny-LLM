@@ -255,3 +255,31 @@ def test_elsewhere_atlas_schema_and_train_eval_separation() -> None:
     assert practice_rec["is_unanswerable"] is True
     assert practice_rec["accepted_answers"] == ["UNKNOWN"]
 
+
+def test_dataset_c_entity_typing_and_subject_aware_prose() -> None:
+    from src.build_dataset_c_representations import (
+        classify_entity_type,
+        parse_structured_passage,
+        sentence_subject_matches,
+    )
+
+    parsed = parse_structured_passage("Platon Inácio \u2014 birth year: 1980, profession: geologist.")
+    assert parsed is not None
+    ent, pairs = parsed
+    assert ent == "Platon Inácio"
+    assert classify_entity_type({a for a, _ in pairs}) == "person"
+    assert classify_entity_type({"charter year", "weekly market day"}) == "city"
+    assert classify_entity_type({"capital city", "currency"}) == "country"
+
+    # Subject-aware prose check catches same-subject cue, ignores distant mention
+    assert sentence_subject_matches(
+        "platon inácio won a major prize in 2032.",
+        "platon inácio",
+        ["prize", "award"],
+    ) is True
+    assert sentence_subject_matches(
+        "okaprata holds a long history involving many unrelated topics and records across decades before ever mentioning any other city name like belsthal at the very end.",
+        "belsthal",
+        ["prize"],
+    ) is False
+

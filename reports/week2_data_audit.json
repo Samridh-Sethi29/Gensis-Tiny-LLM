@@ -1,128 +1,69 @@
 {
+  "audit_version": "v2_strict_typed_6_types",
   "dataset_c_audit": {
-    "sft_total_rows": 51476,
+    "sft_total_rows": 63902,
     "by_question_type": {
       "direct_recall": 26973,
-      "paraphrased_recall": 13638,
       "reverse_recall": 5717,
-      "missing_information": 5148
+      "missing_information": 5725,
+      "paraphrased_recall": 13487,
+      "two_hop_reasoning": 6000,
+      "false_premise_correction": 6000
     },
     "duplicates": {
       "exact_duplicate_questions": 0,
       "normalized_duplicate_questions": 0,
-      "unique_exact_questions": 51476,
-      "unique_normalized_questions": 51476,
-      "conflicting_questions_count": 0,
-      "conflicting_samples": []
+      "unique_exact_questions": 63902,
+      "unique_normalized_questions": 63902,
+      "conflicting_questions_count": 0
+    },
+    "answer_formatting": {
+      "format_issues": 0
     },
     "grounding": {
       "missing_or_invalid_source_id_rows": 0,
       "unsupported_answerable_rows": 0,
-      "unsupported_samples": []
+      "two_hop_invalid_rows": 0,
+      "false_premise_invalid_rows": 0
     },
-    "unknown_full_corpus_audit": {
-      "total_unknown_examples_audited": 5148,
-      "false_unknown_exact_attr_in_other_doc": 906,
-      "false_unknown_keyword_hit_in_other_doc": 241,
-      "total_suspect_unknowns": 1147,
-      "suspect_rate_pct": 22.28,
-      "samples": [
-        {
-          "doc_id": "D025848",
-          "match_type": "exact_attr_in_other_doc",
-          "attr": "latest review year",
-          "entity": "Belsthal",
-          "snippet": "Okaprata \u2014 archive city: Belsthal, civic emblem: paper boat, latest review year: 2033, resident population: 395440 residents, signature dish: Plantain Katsu."
-        },
-        {
-          "doc_id": "D068894",
-          "match_type": "exact_attr_in_other_doc",
-          "attr": "team size",
-          "entity": "Kalasokol",
-          "snippet": "The departure city of Pratasurya Expedition is Kalasokol. Its team size is 4 people. The catalogue cover colour of Pratasurya Expedition is jade."
-        },
-        {
-          "doc_id": "D054202",
-          "match_type": "exact_attr_in_other_doc",
-          "attr": "profession",
-          "entity": "Midoribarra Foundation",
-          "snippet": "Daksha Cavalcanti lives in Ghatbaixo and works for Midoribarra Foundation. By profession, Daksha Cavalcanti is a mathematician. Their birthplace is Forteghat, their year of birth 1"
-        },
-        {
-          "doc_id": "D029655",
-          "match_type": "exact_attr_in_other_doc",
-          "attr": "latest prize year",
-          "entity": "Pallavi Basu",
-          "snippet": "Aoisever Foundation \u2014 latest prize year: 2015, staff size: 236 people, branch count: 2 branches, director: Pallavi Basu."
-        },
-        {
-          "doc_id": "D046290",
-          "match_type": "exact_attr_in_other_doc",
-          "attr": "destination",
-          "entity": "Sokoloka Canyon",
-          "snippet": "Altosaka Survey \u2014 expedition leader: Ravinder Nakamori, team size: 15 people, destination: Sokoloka Canyon."
-        }
-      ]
+    "unknown_strict_audit": {
+      "total_unknown_examples_audited": 5725,
+      "incompatible_entity_type": 0,
+      "prose_same_subject_hits": 0,
+      "bad_format_count": 0,
+      "all_unknown_checks_clean": true
     },
     "repetition": {
       "unique_entities_in_sft": 2997,
-      "max_examples_per_entity": 27,
-      "top_5_entities": [
-        [
-          "Bomverh Research Centre",
-          27
-        ],
-        [
-          "Wasabi Raita",
-          26
-        ],
-        [
-          "Purasol Research Centre",
-          26
-        ],
-        [
-          "Polyshima Traverse",
-          26
-        ],
-        [
-          "Sakasokol Receiver",
-          26
-        ]
-      ],
+      "max_examples_per_entity": 33,
       "top_5_completions": [
         [
           "UNKNOWN",
-          5148
+          5725
         ],
         [
           "2035",
-          433
+          516
         ],
         [
           "2034",
-          429
+          508
         ],
         [
           "2033",
-          411
+          487
         ],
         [
           "2032",
-          378
+          462
         ]
-      ],
-      "unique_attributes": 90
+      ]
     },
     "practice_leakage": {
-      "sft_exact_question_overlap": 5,
-      "sft_normalized_question_overlap": 5,
+      "sft_exact_question_overlap": 0,
+      "sft_normalized_question_overlap": 0,
       "cpt_row_count": 90111,
       "cpt_practice_id_overlap": 0
-    },
-    "corpus_mix_for_future_2hop_and_false_premise": {
-      "total_corpus_passages": 90111,
-      "structured_fact_sheets": 9059,
-      "natural_prose_passages": 81052
     }
   },
   "datasets_ab_integrity": {

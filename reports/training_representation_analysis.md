@@ -1,52 +1,52 @@
-# Neutron Star — Dataset C Training Representation & Quality Report
+# Neutron Star — Dataset C Training Representation & Quality Report (v2)
 
 **Generated (UTC):** `2026-12-27`  
-**Source:** `data/processed/elsewhere_atlas/corpus.parquet` (`usage_role='train_corpus'`, `90,111` passages)  
-**Practice/Eval data touched:** **`NO` (0 practice questions or answers read)**  
+**Source:** `data/processed/elsewhere_atlas/corpus.parquet` (`90,111` passages, `usage_role='train_corpus'`)  
+**Practice expected/accepted answers read:** **`NO` (question strings used solely as collision blocklist)**  
 **Seed:** `42`
 
 ---
 
-## 1. Two-Stage Training Representations (for Experiment A vs Experiment B)
+## 1. Training Artifacts
 
-| Artifact | Format | Rows | Used In | Provenance |
-| :--- | :--- | ---: | :--- | :--- |
-| `data/training/dataset_c/cpt_corpus.jsonl` | Raw corpus passages (`text`) | `90,111` | Experiment B (CPT stage only) | All `D000001`..`D090111` |
-| `data/training/dataset_c/sft_verified_qa.jsonl` | Official `PROMPT` → concise value / `UNKNOWN` | `51,476` | **Identical** for Exp A & Exp B SFT | Verified from `9,059` structured fact sheets |
+| Artifact | Rows | Purpose |
+| :--- | ---: | :--- |
+| `data/training/dataset_c/cpt_corpus.jsonl` | `90,111` | Raw passages for Experiment B CPT stage |
+| `data/training/dataset_c/sft_verified_qa.jsonl` | `63,902` | **Identical** verified SFT set for Exp A & Exp B |
+| `reports/unknown_audit_report.json` | `5,725` accepted | Full rejection/acceptance audit of typed `UNKNOWN` generation |
 
 ---
 
-## 2. SFT Example Breakdown by Question Type
+## 2. All 6 Official Question Types (Natural Corpus-Supported Counts)
 
-| Question Type | Count | Share | Verification Rule |
+| Question Type | Count | Share | Verification Method |
 | :--- | ---: | ---: | :--- |
-| `direct_recall` | `26,973` | `52.4%` | Exact `(entity, attr, val)` tuple from structured fact sheet |
-| `missing_information` | `5,148` | `10.0%` | Common world attribute absent from entity record -> exact `UNKNOWN` |
-| `paraphrased_recall` | `13,638` | `26.5%` | Alternate phrasing of verified `(entity, attr, val)` fact |
-| `reverse_recall` | `5,717` | `11.1%` | Unique `(attr, val) -> entity` mapping verified in structured index |
+| `direct_recall` | `26,973` | `42.2%` | Verified deterministically from `corpus.parquet` |
+| `paraphrased_recall` | `13,487` | `21.1%` | Verified deterministically from `corpus.parquet` |
+| `reverse_recall` | `5,717` | `8.9%` | Verified deterministically from `corpus.parquet` |
+| `two_hop_reasoning` | `6,000` | `9.4%` | Verified deterministically from `corpus.parquet` |
+| `false_premise_correction` | `6,000` | `9.4%` | Verified deterministically from `corpus.parquet` |
+| `missing_information` | `5,725` | `9.0%` | Verified deterministically from `corpus.parquet` |
+
+- **Exact practice-question collisions avoided via rephrasing:** `11` (supporting facts preserved).
+- **Typed entities classified (12-type ontology):** `2,997` / `2,997` (`0` untyped skipped for `UNKNOWN`).
+- **UNKNOWN candidates evaluated / accepted / rejected (prose same-subject):** `5,994` / `5,725` / `269`.
 
 ---
 
-## 3. Why Start With Deterministic Fact-Sheet Extraction?
+## 3. Entity-Type Distribution (12 Discovered Schemas)
 
-- **Zero hallucination risk:** Every single answer comes verbatim from an official corpus passage ID (`D######`). No outside knowledge or teacher guesses.
-- **Exact output format alignment:** Trains the student to emit ONLY the concise value (never full sentences or explanations) and exact `UNKNOWN` for missing attributes.
-- **Clean controlled comparison:** Both Experiment A (`Direct SFT`) and Experiment B (`CPT -> SFT`) train their SFT stage on this **exact same** `sft_verified_qa.jsonl` file.
-- **Known limitation (next iteration):** `two_hop_reasoning` and `false_premise_correction` are not yet synthesized from the deterministic parser; they can be added in a follow-up teacher-assisted or graph-join pass once the controlled comparison baseline is established.
-
----
-
-## 4. Top 10 Extracted Attributes
-
-| Attribute | Occurrences |
+| Entity Type | Count |
 | :--- | ---: |
-| `archive city` | `1,155` |
-| `latest review year` | `771` |
-| `primary employer` | `699` |
-| `birthplace` | `699` |
-| `birth year` | `699` |
-| `profession` | `699` |
-| `favourite pastime` | `699` |
-| `first language` | `699` |
-| `current city of residence` | `699` |
-| `latest prize year` | `541` |
+| `person` | `699` |
+| `city` | `400` |
+| `organization` | `398` |
+| `instrument` | `300` |
+| `book` | `250` |
+| `landmark` | `250` |
+| `expedition` | `200` |
+| `region` | `150` |
+| `dish` | `120` |
+| `festival` | `100` |
+| `tradition` | `80` |
+| `country` | `50` |
