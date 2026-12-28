@@ -1,0 +1,19 @@
+{
+  "corpus": "A",
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "adapter": null,
+  "seed": 42,
+  "checker": "PRELIMINARY",
+  "overall_correct": 0,
+  "overall_total": 197,
+  "overall_accuracy": 0.0,
+  "by_category": {
+    "uncategorized": {
+      "correct": 0,
+      "total": 197,
+      "accuracy": 0.0
+    }
+  },
+  "predictions_file": "results\\student_a\\baseline_eval.jsonl"
+}

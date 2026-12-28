@@ -1,0 +1,66 @@
+{
+  "experiment": "exp_c_direct_sft",
+  "mode": "smoke",
+  "timestamp_utc": "2026-12-27T17:48:11.661166+00:00",
+  "model_repo_id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "model_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "base_params": 361821120,
+  "trainable_lora_params": 8683520,
+  "total_unmerged_params": 370504640,
+  "base_weights_unchanged": true,
+  "train_file": "data\\training\\dataset_c\\sft_verified_qa.jsonl",
+  "num_examples": 64,
+  "non_pad_tokens_per_epoch": 6077,
+  "supervised_tokens_per_epoch": 358,
+  "truncated_count": 0,
+  "prefix_mismatch_count": 0,
+  "epochs": 0.0,
+  "global_steps": 3,
+  "train_loss": 4.328188,
+  "batch_size": 16,
+  "grad_accum": 1,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0002,
+  "warmup_steps": 1,
+  "max_seq_len": 256,
+  "bf16": true,
+  "gradient_checkpointing": true,
+  "peak_vram_mib": 1856.64,
+  "ram_start_avail_gib": 3.23,
+  "ram_end_avail_gib": 2.42,
+  "process_rss_gib": 1.514,
+  "elapsed_sec": 2.19,
+  "adapter_dir": "models\\student_c\\exp_a_smoke\\adapter",
+  "log_history": [
+    {
+      "loss": 4.646805763244629,
+      "grad_norm": 1.98954176902771,
+      "learning_rate": 0.0,
+      "epoch": 0.25,
+      "step": 1
+    },
+    {
+      "loss": 3.85402512550354,
+      "grad_norm": 1.829469919204712,
+      "learning_rate": 0.0002,
+      "epoch": 0.5,
+      "step": 2
+    },
+    {
+      "loss": 4.483731746673584,
+      "grad_norm": 2.069059133529663,
+      "learning_rate": 0.0001,
+      "epoch": 0.75,
+      "step": 3
+    },
+    {
+      "train_runtime": 2.0389,
+      "train_samples_per_second": 23.542,
+      "train_steps_per_second": 1.471,
+      "total_flos": 9404694927360.0,
+      "train_loss": 4.328187545140584,
+      "epoch": 0.75,
+      "step": 3
+    }
+  ]
+}

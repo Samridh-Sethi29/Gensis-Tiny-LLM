@@ -1,0 +1,19 @@
+{
+  "corpus": "B",
+  "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "adapter": "models/student_b/sft_lora/adapter",
+  "seed": 42,
+  "checker": "PRELIMINARY",
+  "overall_correct": 1,
+  "overall_total": 250,
+  "overall_accuracy": 0.004,
+  "by_category": {
+    "uncategorized": {
+      "correct": 1,
+      "total": 250,
+      "accuracy": 0.004
+    }
+  },
+  "predictions_file": "results\\student_b\\sft_eval.jsonl"
+}

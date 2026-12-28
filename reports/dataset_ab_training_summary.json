@@ -1,0 +1,17 @@
+{
+  "student_a_fictionalqa": {
+    "train_events": 90,
+    "eval_events": 10,
+    "train_rows": 6750,
+    "eval_rows": 197
+  },
+  "student_b_repliqa_0": {
+    "allowed_split": "repliqa_0",
+    "train_docs": 3541,
+    "eval_docs": 50,
+    "train_rows": 17705,
+    "train_unanswerable": 3736,
+    "eval_rows": 250,
+    "eval_unanswerable": 51
+  }
+}

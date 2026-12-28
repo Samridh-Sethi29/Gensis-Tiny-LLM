@@ -1,0 +1,55 @@
+{
+  "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+  "sft_prompt_tokens": {
+    "count": 63902,
+    "total_tokens": 5727227,
+    "min": 84,
+    "p50": 89,
+    "p95": 96,
+    "p99": 99,
+    "max": 107,
+    "mean": 89.63
+  },
+  "sft_total_tokens": {
+    "count": 63902,
+    "total_tokens": 6098046,
+    "min": 88,
+    "p50": 95,
+    "p95": 103,
+    "p99": 106,
+    "max": 118,
+    "mean": 95.43
+  },
+  "sft_completion_tokens": {
+    "count": 63902,
+    "total_tokens": 370819,
+    "min": 3,
+    "p50": 6,
+    "p95": 9,
+    "p99": 11,
+    "max": 14,
+    "mean": 5.8
+  },
+  "sft_over_256_tokens": 0,
+  "sft_over_256_samples": [],
+  "cpt_tokens": {
+    "count": 90111,
+    "total_tokens": 2581651,
+    "min": 7,
+    "p50": 18,
+    "p95": 88,
+    "p99": 116,
+    "max": 149,
+    "mean": 28.65
+  },
+  "cpt_over_256_tokens": 0,
+  "loss_masking_check": {
+    "prompt_prefix_exact_match": true,
+    "masked_tokens_count": 86,
+    "supervised_tokens_count": 5,
+    "expected_completion": "golden bell",
+    "decoded_supervised_target": "golden bell<|im_end|>\n"
+  },
+  "live_ram_avail_gib": 3.36
+}
