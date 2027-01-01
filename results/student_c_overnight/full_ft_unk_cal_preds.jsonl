@@ -1,0 +1,500 @@
+{"question_id": "validation-0001", "prediction": "bayan", "prediction_raw": "bayan", "latency_sec": 0.7673}
+{"question_id": "validation-0002", "prediction": "Kalahigashi mark", "prediction_raw": "Kalahigashi mark", "latency_sec": 0.2588}
+{"question_id": "validation-0003", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1824}
+{"question_id": "validation-0004", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1702}
+{"question_id": "validation-0005", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1516}
+{"question_id": "validation-0006", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1534}
+{"question_id": "validation-0007", "prediction": "1969", "prediction_raw": "1969", "latency_sec": 0.1884}
+{"question_id": "validation-0008", "prediction": "15 days", "prediction_raw": "15 days", "latency_sec": 0.157}
+{"question_id": "validation-0009", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1618}
+{"question_id": "validation-0010", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2243}
+{"question_id": "validation-0011", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2316}
+{"question_id": "validation-0012", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.159}
+{"question_id": "validation-0013", "prediction": "Marathi", "prediction_raw": "Marathi", "latency_sec": 0.1191}
+{"question_id": "validation-0014", "prediction": "Friday", "prediction_raw": "Friday", "latency_sec": 0.0913}
+{"question_id": "validation-0015", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1646}
+{"question_id": "validation-0016", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1661}
+{"question_id": "validation-0017", "prediction": "Sokolbelo Canyon", "prediction_raw": "Sokolbelo Canyon", "latency_sec": 0.2919}
+{"question_id": "validation-0018", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.2574}
+{"question_id": "validation-0019", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2385}
+{"question_id": "validation-0020", "prediction": "photography", "prediction_raw": "photography", "latency_sec": 0.1124}
+{"question_id": "validation-0021", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2736}
+{"question_id": "validation-0022", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1703}
+{"question_id": "validation-0023", "prediction": "Gujarati", "prediction_raw": "Gujarati", "latency_sec": 0.1512}
+{"question_id": "validation-0024", "prediction": "crescent moon", "prediction_raw": "crescent moon", "latency_sec": 0.1847}
+{"question_id": "validation-0025", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.2043}
+{"question_id": "validation-0026", "prediction": "1549 hectares", "prediction_raw": "1549 hectares", "latency_sec": 0.2409}
+{"question_id": "validation-0027", "prediction": "Kazuma Nambiar", "prediction_raw": "Kazuma Nambiar", "latency_sec": 0.2698}
+{"question_id": "validation-0028", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1526}
+{"question_id": "validation-0029", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1627}
+{"question_id": "validation-0030", "prediction": "Malayalam", "prediction_raw": "Malayalam", "latency_sec": 0.168}
+{"question_id": "validation-0031", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.251}
+{"question_id": "validation-0032", "prediction": "basmati rice", "prediction_raw": "basmati rice", "latency_sec": 0.2141}
+{"question_id": "validation-0033", "prediction": "sake", "prediction_raw": "sake", "latency_sec": 0.1236}
+{"question_id": "validation-0034", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.1515}
+{"question_id": "validation-0035", "prediction": "Kupasaka Rangoli Tilework", "prediction_raw": "Kupasaka Rangoli Tilework", "latency_sec": 0.4097}
+{"question_id": "validation-0036", "prediction": "tilework", "prediction_raw": "tilework", "latency_sec": 0.1072}
+{"question_id": "validation-0037", "prediction": "Sokolnovo Canyon", "prediction_raw": "Sokolnovo Canyon", "latency_sec": 0.2922}
+{"question_id": "validation-0038", "prediction": "blue lantern", "prediction_raw": "blue lantern", "latency_sec": 0.1115}
+{"question_id": "validation-0039", "prediction": "Vaibhav Imai", "prediction_raw": "Vaibhav Imai", "latency_sec": 0.2908}
+{"question_id": "validation-0040", "prediction": "2020", "prediction_raw": "2020", "latency_sec": 0.2}
+{"question_id": "validation-0041", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1914}
+{"question_id": "validation-0042", "prediction": "Eduarda Kuzmichev", "prediction_raw": "Eduarda Kuzmichev", "latency_sec": 0.384}
+{"question_id": "validation-0043", "prediction": "24 pages", "prediction_raw": "24 pages", "latency_sec": 0.1463}
+{"question_id": "validation-0044", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2387}
+{"question_id": "validation-0045", "prediction": "10 branches", "prediction_raw": "10 branches", "latency_sec": 0.1322}
+{"question_id": "validation-0046", "prediction": "Snegratna", "prediction_raw": "Snegratna", "latency_sec": 0.1743}
+{"question_id": "validation-0047", "prediction": "wheat", "prediction_raw": "wheat", "latency_sec": 0.0626}
+{"question_id": "validation-0048", "prediction": "1000 copies", "prediction_raw": "1000 copies", "latency_sec": 0.1882}
+{"question_id": "validation-0049", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1928}
+{"question_id": "validation-0050", "prediction": "Tuesday", "prediction_raw": "Tuesday", "latency_sec": 0.0671}
+{"question_id": "validation-0051", "prediction": "sandstone", "prediction_raw": "sandstone", "latency_sec": 0.1025}
+{"question_id": "validation-0052", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.2103}
+{"question_id": "validation-0053", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1429}
+{"question_id": "validation-0054", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1316}
+{"question_id": "validation-0055", "prediction": "Kazuma Nambiar", "prediction_raw": "Kazuma Nambiar", "latency_sec": 0.2243}
+{"question_id": "validation-0056", "prediction": "Palmavayu Sitar and Bayan Fair", "prediction_raw": "Palmavayu Sitar and Bayan Fair", "latency_sec": 0.3806}
+{"question_id": "validation-0057", "prediction": "cobalt", "prediction_raw": "cobalt", "latency_sec": 0.1006}
+{"question_id": "validation-0058", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.2572}
+{"question_id": "validation-0059", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1693}
+{"question_id": "validation-0060", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1845}
+{"question_id": "validation-0061", "prediction": "block printing", "prediction_raw": "block printing", "latency_sec": 0.1048}
+{"question_id": "validation-0062", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2061}
+{"question_id": "validation-0063", "prediction": "10 people", "prediction_raw": "10 people", "latency_sec": 0.1291}
+{"question_id": "validation-0064", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1378}
+{"question_id": "validation-0065", "prediction": "maize", "prediction_raw": "maize", "latency_sec": 0.1159}
+{"question_id": "validation-0066", "prediction": "basmati rice", "prediction_raw": "basmati rice", "latency_sec": 0.1643}
+{"question_id": "validation-0067", "prediction": "10 people", "prediction_raw": "10 people", "latency_sec": 0.13}
+{"question_id": "validation-0068", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.1392}
+{"question_id": "validation-0069", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.1029}
+{"question_id": "validation-0070", "prediction": "Sokolbelo Canyon", "prediction_raw": "Sokolbelo Canyon", "latency_sec": 0.2405}
+{"question_id": "validation-0071", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1302}
+{"question_id": "validation-0072", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1288}
+{"question_id": "validation-0073", "prediction": "Severoka Laboratory", "prediction_raw": "Severoka Laboratory", "latency_sec": 0.1716}
+{"question_id": "validation-0074", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.2336}
+{"question_id": "validation-0075", "prediction": "Kottanishi", "prediction_raw": "Kottanishi", "latency_sec": 0.1588}
+{"question_id": "validation-0076", "prediction": "designer", "prediction_raw": "designer", "latency_sec": 0.0968}
+{"question_id": "validation-0077", "prediction": "Sokolbhumi Science Council", "prediction_raw": "Sokolbhumi Science Council", "latency_sec": 0.3057}
+{"question_id": "validation-0078", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1269}
+{"question_id": "validation-0079", "prediction": "1909", "prediction_raw": "1909", "latency_sec": 0.1716}
+{"question_id": "validation-0080", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1298}
+{"question_id": "validation-0081", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1233}
+{"question_id": "validation-0082", "prediction": "Porcini Kadhi", "prediction_raw": "Porcini Kadhi", "latency_sec": 0.2073}
+{"question_id": "validation-0083", "prediction": "2032", "prediction_raw": "2032", "latency_sec": 0.169}
+{"question_id": "validation-0084", "prediction": "Kazuma Nambiar", "prediction_raw": "Kazuma Nambiar", "latency_sec": 0.2138}
+{"question_id": "validation-0085", "prediction": "shale", "prediction_raw": "shale", "latency_sec": 0.0956}
+{"question_id": "validation-0086", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1234}
+{"question_id": "validation-0087", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1971}
+{"question_id": "validation-0088", "prediction": "Tsukibarra Territory", "prediction_raw": "Tsukibarra Territory", "latency_sec": 0.2358}
+{"question_id": "validation-0089", "prediction": "Kottanishi", "prediction_raw": "Kottanishi", "latency_sec": 0.1623}
+{"question_id": "validation-0090", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1335}
+{"question_id": "validation-0091", "prediction": "2032", "prediction_raw": "2032", "latency_sec": 0.161}
+{"question_id": "validation-0092", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1945}
+{"question_id": "validation-0093", "prediction": "literary criticism", "prediction_raw": "literary criticism", "latency_sec": 0.1244}
+{"question_id": "validation-0094", "prediction": "Snegclaro Plateau", "prediction_raw": "Snegclaro Plateau", "latency_sec": 0.2}
+{"question_id": "validation-0095", "prediction": "quartzite", "prediction_raw": "quartzite", "latency_sec": 0.1249}
+{"question_id": "validation-0096", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1382}
+{"question_id": "validation-0097", "prediction": "taiko", "prediction_raw": "taiko", "latency_sec": 0.1078}
+{"question_id": "validation-0098", "prediction": "Kazeloka", "prediction_raw": "Kazeloka", "latency_sec": 0.1683}
+{"question_id": "validation-0099", "prediction": "Sakabranco", "prediction_raw": "Sakabranco", "latency_sec": 0.2005}
+{"question_id": "validation-0100", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1995}
+{"question_id": "validation-0101", "prediction": "Friday", "prediction_raw": "Friday", "latency_sec": 0.068}
+{"question_id": "validation-0102", "prediction": "slate", "prediction_raw": "slate", "latency_sec": 0.1325}
+{"question_id": "validation-0103", "prediction": "Vaibhav Imai", "prediction_raw": "Vaibhav Imai", "latency_sec": 0.2466}
+{"question_id": "validation-0104", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1737}
+{"question_id": "validation-0105", "prediction": "Letters from Lagoaloka", "prediction_raw": "Letters from Lagoaloka", "latency_sec": 0.2398}
+{"question_id": "validation-0106", "prediction": "2032", "prediction_raw": "2032", "latency_sec": 0.1674}
+{"question_id": "validation-0107", "prediction": "Malayalam", "prediction_raw": "Malayalam", "latency_sec": 0.1267}
+{"question_id": "validation-0108", "prediction": "10 branches", "prediction_raw": "10 branches", "latency_sec": 0.1513}
+{"question_id": "validation-0109", "prediction": "dashi infusion", "prediction_raw": "dashi infusion", "latency_sec": 0.1406}
+{"question_id": "validation-0110", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.1841}
+{"question_id": "validation-0111", "prediction": "park", "prediction_raw": "park", "latency_sec": 0.0754}
+{"question_id": "validation-0112", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1396}
+{"question_id": "validation-0113", "prediction": "Tsukibarra Territory", "prediction_raw": "Tsukibarra Territory", "latency_sec": 0.2494}
+{"question_id": "validation-0114", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1297}
+{"question_id": "validation-0115", "prediction": "Tsukibarra Territory", "prediction_raw": "Tsukibarra Territory", "latency_sec": 0.2297}
+{"question_id": "validation-0116", "prediction": "15 days", "prediction_raw": "15 days", "latency_sec": 0.1538}
+{"question_id": "validation-0117", "prediction": "wheat", "prediction_raw": "wheat", "latency_sec": 0.0756}
+{"question_id": "validation-0118", "prediction": "calligraphy", "prediction_raw": "calligraphy", "latency_sec": 0.1061}
+{"question_id": "validation-0119", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1539}
+{"question_id": "validation-0120", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1429}
+{"question_id": "validation-0121", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1954}
+{"question_id": "validation-0122", "prediction": "100 people", "prediction_raw": "100 people", "latency_sec": 0.1572}
+{"question_id": "validation-0123", "prediction": "10 branches", "prediction_raw": "10 branches", "latency_sec": 0.1359}
+{"question_id": "validation-0124", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.123}
+{"question_id": "validation-0125", "prediction": "Tsukaclaro Province", "prediction_raw": "Tsukaclaro Province", "latency_sec": 0.223}
+{"question_id": "validation-0126", "prediction": "Kottanishi", "prediction_raw": "Kottanishi", "latency_sec": 0.16}
+{"question_id": "validation-0127", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1306}
+{"question_id": "validation-0128", "prediction": "Sugimedved Research Centre", "prediction_raw": "Sugimedved Research Centre", "latency_sec": 0.2538}
+{"question_id": "validation-0129", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1925}
+{"question_id": "validation-0130", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1608}
+{"question_id": "validation-0131", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.167}
+{"question_id": "validation-0132", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2023}
+{"question_id": "validation-0133", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1911}
+{"question_id": "validation-0134", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.24}
+{"question_id": "validation-0135", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.134}
+{"question_id": "validation-0136", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1273}
+{"question_id": "validation-0137", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2064}
+{"question_id": "validation-0138", "prediction": "1905 grams", "prediction_raw": "1905 grams", "latency_sec": 0.2054}
+{"question_id": "validation-0139", "prediction": "Letters from Lagoaparvat", "prediction_raw": "Letters from Lagoaparvat", "latency_sec": 0.313}
+{"question_id": "validation-0140", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1634}
+{"question_id": "validation-0141", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1433}
+{"question_id": "validation-0142", "prediction": "jasmine", "prediction_raw": "jasmine", "latency_sec": 0.105}
+{"question_id": "validation-0143", "prediction": "short fiction", "prediction_raw": "short fiction", "latency_sec": 0.0905}
+{"question_id": "validation-0144", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1974}
+{"question_id": "validation-0145", "prediction": "Letters from Lagoaloka", "prediction_raw": "Letters from Lagoaloka", "latency_sec": 0.2617}
+{"question_id": "validation-0146", "prediction": "10000 copies", "prediction_raw": "10000 copies", "latency_sec": 0.2402}
+{"question_id": "validation-0147", "prediction": "rowing", "prediction_raw": "rowing", "latency_sec": 0.0704}
+{"question_id": "validation-0148", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2075}
+{"question_id": "validation-0149", "prediction": "Letters from Lagoaparvat", "prediction_raw": "Letters from Lagoaparvat", "latency_sec": 0.3028}
+{"question_id": "validation-0150", "prediction": "230 grams", "prediction_raw": "230 grams", "latency_sec": 0.1658}
+{"question_id": "validation-0151", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.2237}
+{"question_id": "validation-0152", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1361}
+{"question_id": "validation-0153", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2258}
+{"question_id": "validation-0154", "prediction": "Sakabranco", "prediction_raw": "Sakabranco", "latency_sec": 0.19}
+{"question_id": "validation-0155", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1331}
+{"question_id": "validation-0156", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.132}
+{"question_id": "validation-0157", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1233}
+{"question_id": "validation-0158", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2334}
+{"question_id": "validation-0159", "prediction": "2032", "prediction_raw": "2032", "latency_sec": 0.1682}
+{"question_id": "validation-0160", "prediction": "Porcini Kadhi", "prediction_raw": "Porcini Kadhi", "latency_sec": 0.1991}
+{"question_id": "validation-0161", "prediction": "19 watts", "prediction_raw": "19 watts", "latency_sec": 0.1306}
+{"question_id": "validation-0162", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.1291}
+{"question_id": "validation-0163", "prediction": "Tamil", "prediction_raw": "Tamil", "latency_sec": 0.1135}
+{"question_id": "validation-0164", "prediction": "maize", "prediction_raw": "maize", "latency_sec": 0.1027}
+{"question_id": "validation-0165", "prediction": "12 branches", "prediction_raw": "12 branches", "latency_sec": 0.132}
+{"question_id": "validation-0166", "prediction": "17 kilometres", "prediction_raw": "17 kilometres", "latency_sec": 0.1339}
+{"question_id": "validation-0167", "prediction": "Snegouro", "prediction_raw": "Snegouro", "latency_sec": 0.1755}
+{"question_id": "validation-0168", "prediction": "1700 grams", "prediction_raw": "1700 grams", "latency_sec": 0.2076}
+{"question_id": "validation-0169", "prediction": "rowing", "prediction_raw": "rowing", "latency_sec": 0.0621}
+{"question_id": "validation-0170", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2002}
+{"question_id": "validation-0171", "prediction": "Kashinuvem", "prediction_raw": "Kashinuvem", "latency_sec": 0.2019}
+{"question_id": "validation-0172", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2123}
+{"question_id": "validation-0173", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.1092}
+{"question_id": "validation-0174", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.1027}
+{"question_id": "validation-0175", "prediction": "Letters from Lagoaparvat", "prediction_raw": "Letters from Lagoaparvat", "latency_sec": 0.2881}
+{"question_id": "validation-0176", "prediction": "Kishore Upadhyay", "prediction_raw": "Kishore Upadhyay", "latency_sec": 0.2536}
+{"question_id": "validation-0177", "prediction": "Palmavayu Sitar and Bayan Fair", "prediction_raw": "Palmavayu Sitar and Bayan Fair", "latency_sec": 0.3652}
+{"question_id": "validation-0178", "prediction": "10 people", "prediction_raw": "10 people", "latency_sec": 0.1475}
+{"question_id": "validation-0179", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1425}
+{"question_id": "validation-0180", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2011}
+{"question_id": "validation-0181", "prediction": "Sokolsthal District", "prediction_raw": "Sokolsthal District", "latency_sec": 0.244}
+{"question_id": "validation-0182", "prediction": "Sokolsthal District", "prediction_raw": "Sokolsthal District", "latency_sec": 0.2318}
+{"question_id": "validation-0183", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2294}
+{"question_id": "validation-0184", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1346}
+{"question_id": "validation-0185", "prediction": "cobalt", "prediction_raw": "cobalt", "latency_sec": 0.0927}
+{"question_id": "validation-0186", "prediction": "ceramic plate", "prediction_raw": "ceramic plate", "latency_sec": 0.1237}
+{"question_id": "validation-0187", "prediction": "taiko", "prediction_raw": "taiko", "latency_sec": 0.0991}
+{"question_id": "validation-0188", "prediction": "birch tree", "prediction_raw": "birch tree", "latency_sec": 0.1577}
+{"question_id": "validation-0189", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1991}
+{"question_id": "validation-0190", "prediction": "cobalt", "prediction_raw": "cobalt", "latency_sec": 0.0955}
+{"question_id": "validation-0191", "prediction": "10 branches", "prediction_raw": "10 branches", "latency_sec": 0.1363}
+{"question_id": "validation-0192", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1267}
+{"question_id": "validation-0193", "prediction": "1934", "prediction_raw": "1934", "latency_sec": 0.1644}
+{"question_id": "validation-0194", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1402}
+{"question_id": "validation-0195", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1436}
+{"question_id": "validation-0196", "prediction": "Monday", "prediction_raw": "Monday", "latency_sec": 0.0671}
+{"question_id": "validation-0197", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.1035}
+{"question_id": "validation-0198", "prediction": "Friday", "prediction_raw": "Friday", "latency_sec": 0.0592}
+{"question_id": "validation-0199", "prediction": "Palmagorn Balalaika Samba Festival", "prediction_raw": "Palmagorn Balalaika Samba Festival", "latency_sec": 0.3493}
+{"question_id": "validation-0200", "prediction": "1803", "prediction_raw": "1803", "latency_sec": 0.1605}
+{"question_id": "validation-0201", "prediction": "Serebrhoshi Territory", "prediction_raw": "Serebrhoshi Territory", "latency_sec": 0.228}
+{"question_id": "validation-0202", "prediction": "100 people", "prediction_raw": "100 people", "latency_sec": 0.1687}
+{"question_id": "validation-0203", "prediction": "7200 residents", "prediction_raw": "7200 residents", "latency_sec": 0.213}
+{"question_id": "validation-0204", "prediction": "Severkotta Observatory", "prediction_raw": "Severkotta Observatory", "latency_sec": 0.2039}
+{"question_id": "validation-0205", "prediction": "acoustics", "prediction_raw": "acoustics", "latency_sec": 0.125}
+{"question_id": "validation-0206", "prediction": "2032", "prediction_raw": "2032", "latency_sec": 0.1507}
+{"question_id": "validation-0207", "prediction": "Kazuma Nomura", "prediction_raw": "Kazuma Nomura", "latency_sec": 0.1952}
+{"question_id": "validation-0208", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.1571}
+{"question_id": "validation-0209", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.094}
+{"question_id": "validation-0210", "prediction": "illustrator", "prediction_raw": "illustrator", "latency_sec": 0.1459}
+{"question_id": "validation-0211", "prediction": "cotton", "prediction_raw": "cotton", "latency_sec": 0.0988}
+{"question_id": "validation-0212", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.1333}
+{"question_id": "validation-0213", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1233}
+{"question_id": "validation-0214", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1345}
+{"question_id": "validation-0215", "prediction": "Snegouro", "prediction_raw": "Snegouro", "latency_sec": 0.159}
+{"question_id": "validation-0216", "prediction": "Sugimedved Traverse", "prediction_raw": "Sugimedved Traverse", "latency_sec": 0.2626}
+{"question_id": "validation-0217", "prediction": "partially successful", "prediction_raw": "partially successful", "latency_sec": 0.1468}
+{"question_id": "validation-0218", "prediction": "Sawacedro Province", "prediction_raw": "Sawacedro Province", "latency_sec": 0.1938}
+{"question_id": "validation-0219", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2016}
+{"question_id": "validation-0220", "prediction": "Letters from Lagoaparvat", "prediction_raw": "Letters from Lagoaparvat", "latency_sec": 0.305}
+{"question_id": "validation-0221", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.2573}
+{"question_id": "validation-0222", "prediction": "Sokolnovo Beacon", "prediction_raw": "Sokolnovo Beacon", "latency_sec": 0.2751}
+{"question_id": "validation-0223", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.1905}
+{"question_id": "validation-0224", "prediction": "19 watts", "prediction_raw": "19 watts", "latency_sec": 0.1321}
+{"question_id": "validation-0225", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1334}
+{"question_id": "validation-0226", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1362}
+{"question_id": "validation-0227", "prediction": "Kashizapad", "prediction_raw": "Kashizapad", "latency_sec": 0.2083}
+{"question_id": "validation-0228", "prediction": "taiko", "prediction_raw": "taiko", "latency_sec": 0.1}
+{"question_id": "validation-0229", "prediction": "2034", "prediction_raw": "2034", "latency_sec": 0.1707}
+{"question_id": "validation-0230", "prediction": "7200 residents", "prediction_raw": "7200 residents", "latency_sec": 0.1908}
+{"question_id": "validation-0231", "prediction": "2034", "prediction_raw": "2034", "latency_sec": 0.1683}
+{"question_id": "validation-0232", "prediction": "10 people", "prediction_raw": "10 people", "latency_sec": 0.1252}
+{"question_id": "validation-0233", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.136}
+{"question_id": "validation-0234", "prediction": "December", "prediction_raw": "December", "latency_sec": 0.0695}
+{"question_id": "validation-0235", "prediction": "Sokolbelo Observatory", "prediction_raw": "Sokolbelo Observatory", "latency_sec": 0.2302}
+{"question_id": "validation-0236", "prediction": "Tsukibarra Territory", "prediction_raw": "Tsukibarra Territory", "latency_sec": 0.2369}
+{"question_id": "validation-0237", "prediction": "Palmagorn Balalaika Samba Festival", "prediction_raw": "Palmagorn Balalaika Samba Festival", "latency_sec": 0.3535}
+{"question_id": "validation-0238", "prediction": "swallow", "prediction_raw": "swallow", "latency_sec": 0.1108}
+{"question_id": "validation-0239", "prediction": "2033", "prediction_raw": "2033", "latency_sec": 0.1588}
+{"question_id": "validation-0240", "prediction": "Kupashiro", "prediction_raw": "Kupashiro", "latency_sec": 0.1557}
+{"question_id": "validation-0241", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1971}
+{"question_id": "validation-0242", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1232}
+{"question_id": "validation-0243", "prediction": "Kupasaka Expedition", "prediction_raw": "Kupasaka Expedition", "latency_sec": 0.2053}
+{"question_id": "validation-0244", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.2394}
+{"question_id": "validation-0245", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1385}
+{"question_id": "validation-0246", "prediction": "2032", "prediction_raw": "2032", "latency_sec": 0.16}
+{"question_id": "validation-0247", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1335}
+{"question_id": "validation-0248", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.1023}
+{"question_id": "validation-0249", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1993}
+{"question_id": "validation-0250", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1246}
+{"question_id": "validation-0251", "prediction": "Porcini Kadhi", "prediction_raw": "Porcini Kadhi", "latency_sec": 0.2038}
+{"question_id": "validation-0252", "prediction": "Kazeled Territory", "prediction_raw": "Kazeled Territory", "latency_sec": 0.1588}
+{"question_id": "validation-0253", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1249}
+{"question_id": "validation-0254", "prediction": "Letters from Lagoasn", "prediction_raw": "Letters from Lagoasn", "latency_sec": 0.2546}
+{"question_id": "validation-0255", "prediction": "Sakabranco", "prediction_raw": "Sakabranco", "latency_sec": 0.1928}
+{"question_id": "validation-0256", "prediction": "Kishore Jordão", "prediction_raw": "Kishore Jordão", "latency_sec": 0.2297}
+{"question_id": "validation-0257", "prediction": "Kefir Naan", "prediction_raw": "Kefir Naan", "latency_sec": 0.1979}
+{"question_id": "validation-0258", "prediction": "bookbinding", "prediction_raw": "bookbinding", "latency_sec": 0.1074}
+{"question_id": "validation-0259", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2414}
+{"question_id": "validation-0260", "prediction": "quartzite", "prediction_raw": "quartzite", "latency_sec": 0.1408}
+{"question_id": "validation-0261", "prediction": "Kashizapad", "prediction_raw": "Kashizapad", "latency_sec": 0.1953}
+{"question_id": "validation-0262", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1244}
+{"question_id": "validation-0263", "prediction": "Snegclaro Plateau", "prediction_raw": "Snegclaro Plateau", "latency_sec": 0.204}
+{"question_id": "validation-0264", "prediction": "taiko", "prediction_raw": "taiko", "latency_sec": 0.1204}
+{"question_id": "validation-0265", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2022}
+{"question_id": "validation-0266", "prediction": "buckwheat groats", "prediction_raw": "buckwheat groats", "latency_sec": 0.1696}
+{"question_id": "validation-0267", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.2098}
+{"question_id": "validation-0268", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1388}
+{"question_id": "validation-0269", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.1827}
+{"question_id": "validation-0270", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1266}
+{"question_id": "validation-0271", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.1021}
+{"question_id": "validation-0272", "prediction": "1000 residents", "prediction_raw": "1000 residents", "latency_sec": 0.2059}
+{"question_id": "validation-0273", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1488}
+{"question_id": "validation-0274", "prediction": "coral", "prediction_raw": "coral", "latency_sec": 0.1119}
+{"question_id": "validation-0275", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.0976}
+{"question_id": "validation-0276", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1239}
+{"question_id": "validation-0277", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.0899}
+{"question_id": "validation-0278", "prediction": "Friday", "prediction_raw": "Friday", "latency_sec": 0.0667}
+{"question_id": "validation-0279", "prediction": "Sokolbelo Canyon", "prediction_raw": "Sokolbelo Canyon", "latency_sec": 0.2195}
+{"question_id": "validation-0280", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1541}
+{"question_id": "validation-0281", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2066}
+{"question_id": "validation-0282", "prediction": "Thursday", "prediction_raw": "Thursday", "latency_sec": 0.0663}
+{"question_id": "validation-0283", "prediction": "wheat", "prediction_raw": "wheat", "latency_sec": 0.0689}
+{"question_id": "validation-0284", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.19}
+{"question_id": "validation-0285", "prediction": "Kshetravesn Academy", "prediction_raw": "Kshetravesn Academy", "latency_sec": 0.2773}
+{"question_id": "validation-0286", "prediction": "Sakabranco", "prediction_raw": "Sakabranco", "latency_sec": 0.2033}
+{"question_id": "validation-0287", "prediction": "100 people", "prediction_raw": "100 people", "latency_sec": 0.1717}
+{"question_id": "validation-0288", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.139}
+{"question_id": "validation-0289", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2338}
+{"question_id": "validation-0290", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2374}
+{"question_id": "validation-0291", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1238}
+{"question_id": "validation-0292", "prediction": "crimson", "prediction_raw": "crimson", "latency_sec": 0.1347}
+{"question_id": "validation-0293", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2325}
+{"question_id": "validation-0294", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1477}
+{"question_id": "validation-0295", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.146}
+{"question_id": "validation-0296", "prediction": "1969", "prediction_raw": "1969", "latency_sec": 0.1535}
+{"question_id": "validation-0297", "prediction": "Kottaozer", "prediction_raw": "Kottaozer", "latency_sec": 0.1897}
+{"question_id": "validation-0298", "prediction": "Letters from Lagoaloka", "prediction_raw": "Letters from Lagoaloka", "latency_sec": 0.2665}
+{"question_id": "validation-0299", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2116}
+{"question_id": "validation-0300", "prediction": "10 people", "prediction_raw": "10 people", "latency_sec": 0.1476}
+{"question_id": "validation-0301", "prediction": "10 guides", "prediction_raw": "10 guides", "latency_sec": 0.1482}
+{"question_id": "validation-0302", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.1378}
+{"question_id": "validation-0303", "prediction": "2015", "prediction_raw": "2015", "latency_sec": 0.1762}
+{"question_id": "validation-0304", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.1089}
+{"question_id": "validation-0305", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.2016}
+{"question_id": "validation-0306", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1308}
+{"question_id": "validation-0307", "prediction": "Serebrhoshi Territory", "prediction_raw": "Serebrhoshi Territory", "latency_sec": 0.2496}
+{"question_id": "validation-0308", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1704}
+{"question_id": "validation-0309", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1402}
+{"question_id": "validation-0310", "prediction": "Sokolbhumi Science Council", "prediction_raw": "Sokolbhumi Science Council", "latency_sec": 0.3064}
+{"question_id": "validation-0311", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1409}
+{"question_id": "validation-0312", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1546}
+{"question_id": "validation-0313", "prediction": "330 grams", "prediction_raw": "330 grams", "latency_sec": 0.1545}
+{"question_id": "validation-0314", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1938}
+{"question_id": "validation-0315", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1448}
+{"question_id": "validation-0316", "prediction": "Cupuaçu Barfi", "prediction_raw": "Cupuaçu Barfi", "latency_sec": 0.2682}
+{"question_id": "validation-0317", "prediction": "lotus flowers", "prediction_raw": "lotus flowers", "latency_sec": 0.1264}
+{"question_id": "validation-0318", "prediction": "Kottahara", "prediction_raw": "Kottahara", "latency_sec": 0.1616}
+{"question_id": "validation-0319", "prediction": "Hindi", "prediction_raw": "Hindi", "latency_sec": 0.1247}
+{"question_id": "validation-0320", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1419}
+{"question_id": "validation-0321", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.2015}
+{"question_id": "validation-0322", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.135}
+{"question_id": "validation-0323", "prediction": "2020", "prediction_raw": "2020", "latency_sec": 0.179}
+{"question_id": "validation-0324", "prediction": "11 guides", "prediction_raw": "11 guides", "latency_sec": 0.1291}
+{"question_id": "validation-0325", "prediction": "Strength in peace", "prediction_raw": "Strength in peace", "latency_sec": 0.1527}
+{"question_id": "validation-0326", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1329}
+{"question_id": "validation-0327", "prediction": "Kefir Naan", "prediction_raw": "Kefir Naan", "latency_sec": 0.1889}
+{"question_id": "validation-0328", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.2265}
+{"question_id": "validation-0329", "prediction": "10 branches", "prediction_raw": "10 branches", "latency_sec": 0.1289}
+{"question_id": "validation-0330", "prediction": "Porcini Kadhi", "prediction_raw": "Porcini Kadhi", "latency_sec": 0.1855}
+{"question_id": "validation-0331", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1997}
+{"question_id": "validation-0332", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1637}
+{"question_id": "validation-0333", "prediction": "Letters from Lagoaparvat", "prediction_raw": "Letters from Lagoaparvat", "latency_sec": 0.2814}
+{"question_id": "validation-0334", "prediction": "Kupamedved", "prediction_raw": "Kupamedved", "latency_sec": 0.1645}
+{"question_id": "validation-0335", "prediction": "Tsukibarra Territory", "prediction_raw": "Tsukibarra Territory", "latency_sec": 0.2278}
+{"question_id": "validation-0336", "prediction": "Severoka Laboratory", "prediction_raw": "Severoka Laboratory", "latency_sec": 0.1591}
+{"question_id": "validation-0337", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1306}
+{"question_id": "validation-0338", "prediction": "Kupamedved", "prediction_raw": "Kupamedved", "latency_sec": 0.1756}
+{"question_id": "validation-0339", "prediction": "Kensuke Kuroki", "prediction_raw": "Kensuke Kuroki", "latency_sec": 0.2281}
+{"question_id": "validation-0340", "prediction": "Sokolnovo Canyon", "prediction_raw": "Sokolnovo Canyon", "latency_sec": 0.2492}
+{"question_id": "validation-0341", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1426}
+{"question_id": "validation-0342", "prediction": "Kensuke Kuroki", "prediction_raw": "Kensuke Kuroki", "latency_sec": 0.2385}
+{"question_id": "validation-0343", "prediction": "170 grams", "prediction_raw": "170 grams", "latency_sec": 0.1569}
+{"question_id": "validation-0344", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1351}
+{"question_id": "validation-0345", "prediction": "Kottanishi", "prediction_raw": "Kottanishi", "latency_sec": 0.1635}
+{"question_id": "validation-0346", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2036}
+{"question_id": "validation-0347", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1955}
+{"question_id": "validation-0348", "prediction": "double fan", "prediction_raw": "double fan", "latency_sec": 0.0988}
+{"question_id": "validation-0349", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.196}
+{"question_id": "validation-0350", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.2442}
+{"question_id": "validation-0351", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.2086}
+{"question_id": "validation-0352", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2005}
+{"question_id": "validation-0353", "prediction": "Friday", "prediction_raw": "Friday", "latency_sec": 0.0694}
+{"question_id": "validation-0354", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1426}
+{"question_id": "validation-0355", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1602}
+{"question_id": "validation-0356", "prediction": "geology", "prediction_raw": "geology", "latency_sec": 0.1058}
+{"question_id": "validation-0357", "prediction": "Kupasaka Expedition", "prediction_raw": "Kupasaka Expedition", "latency_sec": 0.1887}
+{"question_id": "validation-0358", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1464}
+{"question_id": "validation-0359", "prediction": "Sokolshima Institute", "prediction_raw": "Sokolshima Institute", "latency_sec": 0.2171}
+{"question_id": "validation-0360", "prediction": "A Season in Kupasaka", "prediction_raw": "A Season in Kupasaka", "latency_sec": 0.2704}
+{"question_id": "validation-0361", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.222}
+{"question_id": "validation-0362", "prediction": "computational linguistics", "prediction_raw": "computational linguistics", "latency_sec": 0.1304}
+{"question_id": "validation-0363", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2112}
+{"question_id": "validation-0364", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2234}
+{"question_id": "validation-0365", "prediction": "100 hectares", "prediction_raw": "100 hectares", "latency_sec": 0.1572}
+{"question_id": "validation-0366", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1211}
+{"question_id": "validation-0367", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.229}
+{"question_id": "validation-0368", "prediction": "10000 residents", "prediction_raw": "10000 residents", "latency_sec": 0.2326}
+{"question_id": "validation-0369", "prediction": "14 days", "prediction_raw": "14 days", "latency_sec": 0.1208}
+{"question_id": "validation-0370", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1353}
+{"question_id": "validation-0371", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1248}
+{"question_id": "validation-0372", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.0948}
+{"question_id": "validation-0373", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1231}
+{"question_id": "validation-0374", "prediction": "Letters from Lagoaloka", "prediction_raw": "Letters from Lagoaloka", "latency_sec": 0.2468}
+{"question_id": "validation-0375", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1715}
+{"question_id": "validation-0376", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1273}
+{"question_id": "validation-0377", "prediction": "coral", "prediction_raw": "coral", "latency_sec": 0.1003}
+{"question_id": "validation-0378", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.0969}
+{"question_id": "validation-0379", "prediction": "cobalt", "prediction_raw": "cobalt", "latency_sec": 0.1057}
+{"question_id": "validation-0380", "prediction": "1900", "prediction_raw": "1900", "latency_sec": 0.1753}
+{"question_id": "validation-0381", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2064}
+{"question_id": "validation-0382", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1908}
+{"question_id": "validation-0383", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1678}
+{"question_id": "validation-0384", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1267}
+{"question_id": "validation-0385", "prediction": "Hindustani classical music", "prediction_raw": "Hindustani classical music", "latency_sec": 0.2456}
+{"question_id": "validation-0386", "prediction": "Kazeloka", "prediction_raw": "Kazeloka", "latency_sec": 0.1751}
+{"question_id": "validation-0387", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.143}
+{"question_id": "validation-0388", "prediction": "Kazuma Nambiar", "prediction_raw": "Kazuma Nambiar", "latency_sec": 0.232}
+{"question_id": "validation-0389", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.139}
+{"question_id": "validation-0390", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1774}
+{"question_id": "validation-0391", "prediction": "Kensuke Kuroki", "prediction_raw": "Kensuke Kuroki", "latency_sec": 0.2237}
+{"question_id": "validation-0392", "prediction": "Palmamarga Balalaika Samba Festival", "prediction_raw": "Palmamarga Balalaika Samba Festival", "latency_sec": 0.4044}
+{"question_id": "validation-0393", "prediction": "birch tree", "prediction_raw": "birch tree", "latency_sec": 0.1714}
+{"question_id": "validation-0394", "prediction": "bookbinding", "prediction_raw": "bookbinding", "latency_sec": 0.1039}
+{"question_id": "validation-0395", "prediction": "Gujarati", "prediction_raw": "Gujarati", "latency_sec": 0.1407}
+{"question_id": "validation-0396", "prediction": "Kazeloka", "prediction_raw": "Kazeloka", "latency_sec": 0.1547}
+{"question_id": "validation-0397", "prediction": "Kannada", "prediction_raw": "Kannada", "latency_sec": 0.1373}
+{"question_id": "validation-0398", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1485}
+{"question_id": "validation-0399", "prediction": "Kensuke Koyama", "prediction_raw": "Kensuke Koyama", "latency_sec": 0.2255}
+{"question_id": "validation-0400", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.19}
+{"question_id": "validation-0401", "prediction": "10 people", "prediction_raw": "10 people", "latency_sec": 0.1316}
+{"question_id": "validation-0402", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1313}
+{"question_id": "validation-0403", "prediction": "black currants", "prediction_raw": "black currants", "latency_sec": 0.1434}
+{"question_id": "validation-0404", "prediction": "Kazuma Nambiar", "prediction_raw": "Kazuma Nambiar", "latency_sec": 0.2318}
+{"question_id": "validation-0405", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1998}
+{"question_id": "validation-0406", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.2092}
+{"question_id": "validation-0407", "prediction": "birch tree", "prediction_raw": "birch tree", "latency_sec": 0.1753}
+{"question_id": "validation-0408", "prediction": "1568 hectares", "prediction_raw": "1568 hectares", "latency_sec": 0.1901}
+{"question_id": "validation-0409", "prediction": "Sokolmarga", "prediction_raw": "Sokolmarga", "latency_sec": 0.194}
+{"question_id": "validation-0410", "prediction": "physicist", "prediction_raw": "physicist", "latency_sec": 0.097}
+{"question_id": "validation-0411", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1903}
+{"question_id": "validation-0412", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.101}
+{"question_id": "validation-0413", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1409}
+{"question_id": "validation-0414", "prediction": "Snegclaro", "prediction_raw": "Snegclaro", "latency_sec": 0.1668}
+{"question_id": "validation-0415", "prediction": "Soravesn Receiver", "prediction_raw": "Soravesn Receiver", "latency_sec": 0.2183}
+{"question_id": "validation-0416", "prediction": "Kupasaka Birch Block Printing", "prediction_raw": "Kupasaka Birch Block Printing", "latency_sec": 0.2938}
+{"question_id": "validation-0417", "prediction": "taiko", "prediction_raw": "taiko", "latency_sec": 0.1058}
+{"question_id": "validation-0418", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1339}
+{"question_id": "validation-0419", "prediction": "2034", "prediction_raw": "2034", "latency_sec": 0.1631}
+{"question_id": "validation-0420", "prediction": "Palmasever Bossa Raga Nights", "prediction_raw": "Palmasever Bossa Raga Nights", "latency_sec": 0.3573}
+{"question_id": "validation-0421", "prediction": "Sakabranco", "prediction_raw": "Sakabranco", "latency_sec": 0.1927}
+{"question_id": "validation-0422", "prediction": "coral", "prediction_raw": "coral", "latency_sec": 0.0916}
+{"question_id": "validation-0423", "prediction": "partially successful", "prediction_raw": "partially successful", "latency_sec": 0.1337}
+{"question_id": "validation-0424", "prediction": "rowing", "prediction_raw": "rowing", "latency_sec": 0.0642}
+{"question_id": "validation-0425", "prediction": "Soravesn Foundation", "prediction_raw": "Soravesn Foundation", "latency_sec": 0.1913}
+{"question_id": "validation-0426", "prediction": "geologist", "prediction_raw": "geologist", "latency_sec": 0.1036}
+{"question_id": "validation-0427", "prediction": "10 branches", "prediction_raw": "10 branches", "latency_sec": 0.1352}
+{"question_id": "validation-0428", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.1729}
+{"question_id": "validation-0429", "prediction": "Palmavayu", "prediction_raw": "Palmavayu", "latency_sec": 0.2087}
+{"question_id": "validation-0430", "prediction": "725400 residents", "prediction_raw": "725400 residents", "latency_sec": 0.2738}
+{"question_id": "validation-0431", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1479}
+{"question_id": "validation-0432", "prediction": "Snegratna", "prediction_raw": "Snegratna", "latency_sec": 0.1595}
+{"question_id": "validation-0433", "prediction": "Sakabranco", "prediction_raw": "Sakabranco", "latency_sec": 0.1843}
+{"question_id": "validation-0434", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.1861}
+{"question_id": "validation-0435", "prediction": "2018", "prediction_raw": "2018", "latency_sec": 0.1631}
+{"question_id": "validation-0436", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.1535}
+{"question_id": "validation-0437", "prediction": "Tsukibarra Territory", "prediction_raw": "Tsukibarra Territory", "latency_sec": 0.2343}
+{"question_id": "validation-0438", "prediction": "Cranberry Chaas", "prediction_raw": "Cranberry Chaas", "latency_sec": 0.1953}
+{"question_id": "validation-0439", "prediction": "Sokolshima Plateau", "prediction_raw": "Sokolshima Plateau", "latency_sec": 0.2253}
+{"question_id": "validation-0440", "prediction": "bookbinding", "prediction_raw": "bookbinding", "latency_sec": 0.0959}
+{"question_id": "validation-0441", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.126}
+{"question_id": "validation-0442", "prediction": "2034", "prediction_raw": "2034", "latency_sec": 0.1491}
+{"question_id": "validation-0443", "prediction": "science fiction", "prediction_raw": "science fiction", "latency_sec": 0.1022}
+{"question_id": "validation-0444", "prediction": "2034", "prediction_raw": "2034", "latency_sec": 0.1525}
+{"question_id": "validation-0445", "prediction": "Kshetraipê Dupatta Cape", "prediction_raw": "Kshetraipê Dupatta Cape", "latency_sec": 0.3265}
+{"question_id": "validation-0446", "prediction": "Kupatsuki Prefecture", "prediction_raw": "Kupatsuki Prefecture", "latency_sec": 0.2437}
+{"question_id": "validation-0447", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.163}
+{"question_id": "validation-0448", "prediction": "illustrator", "prediction_raw": "illustrator", "latency_sec": 0.1339}
+{"question_id": "validation-0449", "prediction": "Severvale Scanner", "prediction_raw": "Severvale Scanner", "latency_sec": 0.2235}
+{"question_id": "validation-0450", "prediction": "Severkotta Observatory", "prediction_raw": "Severkotta Observatory", "latency_sec": 0.1942}
+{"question_id": "validation-0451", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.2066}
+{"question_id": "validation-0452", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1246}
+{"question_id": "validation-0453", "prediction": "sandstone", "prediction_raw": "sandstone", "latency_sec": 0.0908}
+{"question_id": "validation-0454", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1881}
+{"question_id": "validation-0455", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1257}
+{"question_id": "validation-0456", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1297}
+{"question_id": "validation-0457", "prediction": "polycarbonate", "prediction_raw": "polycarbonate", "latency_sec": 0.1363}
+{"question_id": "validation-0458", "prediction": "computational linguistics", "prediction_raw": "computational linguistics", "latency_sec": 0.1392}
+{"question_id": "validation-0459", "prediction": "1960", "prediction_raw": "1960", "latency_sec": 0.172}
+{"question_id": "validation-0460", "prediction": "Svetlomir Jat", "prediction_raw": "Svetlomir Jat", "latency_sec": 0.2677}
+{"question_id": "validation-0461", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1462}
+{"question_id": "validation-0462", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1242}
+{"question_id": "validation-0463", "prediction": "Sokolnovo Research Centre", "prediction_raw": "Sokolnovo Research Centre", "latency_sec": 0.2762}
+{"question_id": "validation-0464", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1332}
+{"question_id": "validation-0465", "prediction": "Porcini Kadhi", "prediction_raw": "Porcini Kadhi", "latency_sec": 0.1986}
+{"question_id": "validation-0466", "prediction": "dashi infusion", "prediction_raw": "dashi infusion", "latency_sec": 0.1336}
+{"question_id": "validation-0467", "prediction": "Sokolnovo Laboratory", "prediction_raw": "Sokolnovo Laboratory", "latency_sec": 0.2364}
+{"question_id": "validation-0468", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1504}
+{"question_id": "validation-0469", "prediction": "blue lantern", "prediction_raw": "blue lantern", "latency_sec": 0.1105}
+{"question_id": "validation-0470", "prediction": "Marathi", "prediction_raw": "Marathi", "latency_sec": 0.1111}
+{"question_id": "validation-0471", "prediction": "210 grams", "prediction_raw": "210 grams", "latency_sec": 0.1715}
+{"question_id": "validation-0472", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1488}
+{"question_id": "validation-0473", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1351}
+{"question_id": "validation-0474", "prediction": "Kshetraame", "prediction_raw": "Kshetraame", "latency_sec": 0.2033}
+{"question_id": "validation-0475", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1505}
+{"question_id": "validation-0476", "prediction": "Gujarati", "prediction_raw": "Gujarati", "latency_sec": 0.1381}
+{"question_id": "validation-0477", "prediction": "Sawacedro", "prediction_raw": "Sawacedro", "latency_sec": 0.1598}
+{"question_id": "validation-0478", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1878}
+{"question_id": "validation-0479", "prediction": "24 pages", "prediction_raw": "24 pages", "latency_sec": 0.1265}
+{"question_id": "validation-0480", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1336}
+{"question_id": "validation-0481", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1959}
+{"question_id": "validation-0482", "prediction": "7200 residents", "prediction_raw": "7200 residents", "latency_sec": 0.2005}
+{"question_id": "validation-0483", "prediction": "bookbinding", "prediction_raw": "bookbinding", "latency_sec": 0.104}
+{"question_id": "validation-0484", "prediction": "partially successful", "prediction_raw": "partially successful", "latency_sec": 0.1261}
+{"question_id": "validation-0485", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1443}
+{"question_id": "validation-0486", "prediction": "September", "prediction_raw": "September", "latency_sec": 0.0687}
+{"question_id": "validation-0487", "prediction": "geology", "prediction_raw": "geology", "latency_sec": 0.0873}
+{"question_id": "validation-0488", "prediction": "Caboverh Research Centre", "prediction_raw": "Caboverh Research Centre", "latency_sec": 0.2133}
+{"question_id": "validation-0489", "prediction": "2003", "prediction_raw": "2003", "latency_sec": 0.1584}
+{"question_id": "validation-0490", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1324}
+{"question_id": "validation-0491", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1315}
+{"question_id": "validation-0492", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.1287}
+{"question_id": "validation-0493", "prediction": "UNKNOWN", "prediction_raw": "UNKNOWN", "latency_sec": 0.143}
+{"question_id": "validation-0494", "prediction": "ceramic", "prediction_raw": "ceramic", "latency_sec": 0.1004}
+{"question_id": "validation-0495", "prediction": "Severtsuki Survey", "prediction_raw": "Severtsuki Survey", "latency_sec": 0.1958}
+{"question_id": "validation-0496", "prediction": "Sokolnovo", "prediction_raw": "Sokolnovo", "latency_sec": 0.1871}
+{"question_id": "validation-0497", "prediction": "Sokolvana Institute", "prediction_raw": "Sokolvana Institute", "latency_sec": 0.1936}
+{"question_id": "validation-0498", "prediction": "ceramic", "prediction_raw": "ceramic", "latency_sec": 0.1008}
+{"question_id": "validation-0499", "prediction": "Snegratna", "prediction_raw": "Snegratna", "latency_sec": 0.1698}
+{"question_id": "validation-0500", "prediction": "Sokolsthal District", "prediction_raw": "Sokolsthal District", "latency_sec": 0.2165}

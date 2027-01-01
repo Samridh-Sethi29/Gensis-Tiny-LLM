@@ -1,0 +1,62 @@
+{
+  "student_a": {
+    "student": "student_a",
+    "facts_count": 2818,
+    "packed_blocks": 1636,
+    "packed_block_size": 256,
+    "packed_tokens_per_epoch": 418816,
+    "train_qa_total": 10748,
+    "unique_train_questions": 10748,
+    "duplicate_train_questions": 0,
+    "dev_eval_total": 200,
+    "val_questions_checked": 200,
+    "val_overlap_with_train": 0,
+    "val_overlap_with_dev": 0,
+    "train_dev_overlap": 0,
+    "missing_source_ids": 0,
+    "empty_answers": 0,
+    "unknown_count": 929,
+    "unknown_pct": 8.64,
+    "mean_qa_tokens": 72.6,
+    "max_qa_tokens": 110,
+    "qa_over_256_tokens": 0,
+    "question_types": {
+      "paraphrased_recall": 3282,
+      "direct_recall": 3087,
+      "false_premise_correction": 2732,
+      "missing_information": 929,
+      "two_hop_reasoning": 718
+    }
+  },
+  "student_b": {
+    "student": "student_b",
+    "facts_count": 17955,
+    "packed_blocks": 21913,
+    "packed_block_size": 256,
+    "packed_tokens_per_epoch": 5609728,
+    "train_qa_total": 25520,
+    "unique_train_questions": 25520,
+    "duplicate_train_questions": 0,
+    "dev_eval_total": 250,
+    "val_questions_checked": 200,
+    "val_overlap_with_train": 0,
+    "val_overlap_with_dev": 0,
+    "train_dev_overlap": 0,
+    "missing_source_ids": 0,
+    "empty_answers": 0,
+    "unknown_count": 3722,
+    "unknown_pct": 14.58,
+    "mean_qa_tokens": 107.3,
+    "max_qa_tokens": 176,
+    "qa_over_256_tokens": 0,
+    "question_types": {
+      "paraphrased_recall": 7028,
+      "direct_recall": 13988,
+      "missing_information": 3722,
+      "false_premise_correction": 782
+    },
+    "repliqa_source_splits": [
+      "repliqa_0"
+    ]
+  }
+}

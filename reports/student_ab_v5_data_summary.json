@@ -1,0 +1,33 @@
+{
+  "student_a": {
+    "facts_count": 2818,
+    "packed_blocks": 1636,
+    "packed_tokens": 418816,
+    "train_qa_total": 10748,
+    "train_by_type": {
+      "paraphrased_recall": 3282,
+      "direct_recall": 3087,
+      "false_premise_correction": 2732,
+      "missing_information": 929,
+      "two_hop_reasoning": 718
+    },
+    "dev_total": 200,
+    "collisions_avoided": 270
+  },
+  "student_b": {
+    "allowed_split": "repliqa_0",
+    "unique_docs": 3591,
+    "facts_count": 17955,
+    "packed_blocks": 21913,
+    "packed_tokens": 5609728,
+    "train_qa_total": 25520,
+    "train_by_type": {
+      "paraphrased_recall": 7028,
+      "direct_recall": 13988,
+      "missing_information": 3722,
+      "false_premise_correction": 782
+    },
+    "dev_total": 250,
+    "collisions_avoided": 80
+  }
+}

@@ -1,0 +1,10 @@
+experiment,method,total_params,accuracy_pct,raw_score,knowledge_marks_20,answerable_correct,unknown_correct,abstained_on_answerable,wrong,train_loss,train_duration_sec,peak_vram_mib,peak_rss_gib
+untouched_baseline,none,361821120,0.00,-0.1250,0.00,0,0,0,500,NA,0,717.3,0.935
+exp_b_cpt_only,lora_r16_cpt,370504640,0.40,-0.1205,0.00,2,0,0,498,1.3695,2856.6,2319.8,0.620
+exp_a_direct_sft,lora_r16_sft_v2_ep1,370504640,8.40,-0.0190,0.00,23,19,46,412,1.2374,2422.3,2001.1,0.760
+exp_b_cpt_then_sft_ep1,lora_r16_cpt_sft_v2_ep1,370504640,7.00,-0.0418,0.00,27,8,18,447,1.0023,2105.0,2001.1,0.880
+exp_b_cpt_then_sft_ep2_prev_best,lora_r16_cpt_sft_v2_ep2,370504640,8.80,-0.0145,0.00,26,18,46,410,0.8037,4154.4,2001.6,0.870
+exp_b_cpt_then_sft_ep3_best_factual,lora_r16_cpt_sft_v2_ep3,370504640,8.80,-0.0208,0.00,34,10,21,435,0.7400,4154.4,2001.6,0.870
+exp_c_full_ft_v3_ep1,full_ft_adafactor_bf16_v3_ep1,361821120,10.60,0.0060,0.12,27,26,47,400,1.0268,5477.0,2164.5,1.540
+exp_c_full_ft_v3_ep2,full_ft_adafactor_bf16_v3_ep2,361821120,10.00,-0.0013,0.00,25,25,45,405,0.8100,5477.0,2164.5,1.540
+exp_d_full_ft_unk_cal_WINNER,full_ft_adafactor_bf16_v3_unk2x,361821120,11.00,0.0155,0.31,20,35,67,378,0.7867,3229.1,2164.7,0.810
