@@ -1,0 +1,1027 @@
+{
+  "knowledge_marks": 14.850000000000001,
+  "counts": {
+    "correct": 154,
+    "wrong": 44,
+    "abstained": 2
+  },
+  "details": [
+    {
+      "question_id": "A-validation-0000",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0001",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0002",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0003",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0004",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0005",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0006",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0007",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0008",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0009",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0010",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0011",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0012",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0013",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0014",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0015",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0016",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0017",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0018",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0019",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0020",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0021",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0022",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0023",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0024",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0025",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0026",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0027",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0028",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0029",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0030",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0031",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0032",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0033",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0034",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0035",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0036",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0037",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0038",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0039",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0040",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0041",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0042",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0043",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0044",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0045",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0046",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0047",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0048",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0049",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0050",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0051",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0052",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0053",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0054",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0055",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0056",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0057",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0058",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0059",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0060",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0061",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0062",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0063",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0064",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0065",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0066",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0067",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0068",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0069",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0070",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0071",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0072",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0073",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0074",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0075",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0076",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0077",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0078",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0079",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0080",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0081",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0082",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0083",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0084",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0085",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0086",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0087",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0088",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0089",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0090",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0091",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0092",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0093",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0094",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0095",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0096",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0097",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0098",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0099",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0100",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0101",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0102",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0103",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0104",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0105",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0106",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0107",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0108",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0109",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0110",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0111",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0112",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0113",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0114",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0115",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0116",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0117",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0118",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0119",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0120",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0121",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0122",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0123",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0124",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0125",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0126",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0127",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0128",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0129",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0130",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0131",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0132",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0133",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0134",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0135",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0136",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0137",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0138",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0139",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0140",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0141",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0142",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0143",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0144",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0145",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0146",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0147",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0148",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0149",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0150",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0151",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0152",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0153",
+      "outcome": "abstained",
+      "points": 0
+    },
+    {
+      "question_id": "A-validation-0154",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0155",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0156",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0157",
+      "outcome": "abstained",
+      "points": 0
+    },
+    {
+      "question_id": "A-validation-0158",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0159",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0160",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0161",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0162",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0163",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0164",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0165",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0166",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0167",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0168",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0169",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0170",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0171",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0172",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0173",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0174",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0175",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0176",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0177",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0178",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0179",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0180",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0181",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0182",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0183",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0184",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0185",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0186",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0187",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0188",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0189",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0190",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0191",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0192",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0193",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0194",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0195",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0196",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0197",
+      "outcome": "correct",
+      "points": 1
+    },
+    {
+      "question_id": "A-validation-0198",
+      "outcome": "wrong",
+      "points": -0.125
+    },
+    {
+      "question_id": "A-validation-0199",
+      "outcome": "correct",
+      "points": 1
+    }
+  ],
+  "accuracy": 0.77,
+  "n": 200,
+  "meta": {
+    "gguf_path": "models\\gguf\\student_a\\student_a_v6-Q8_0.gguf",
+    "gguf_mib": 368.51,
+    "gguf_under_600_mb": true,
+    "threads": 4,
+    "ctx_size": 1024,
+    "max_new_tokens": 64,
+    "device": "cpu_only_offline",
+    "peak_rss_gib": 0.495,
+    "rss_under_1_75_gib": true,
+    "elapsed_sec": 67.73,
+    "mean_latency_sec": 0.3385,
+    "max_latency_sec": 0.4487,
+    "latency_under_30s": true
+  }
+}

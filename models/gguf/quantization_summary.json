@@ -1,0 +1,74 @@
+{
+  "A": {
+    "name": "student_a_v5",
+    "src_dir": "models\\student_a\\final_best",
+    "f16_bytes": 725553664,
+    "convert_sec": 59.3,
+    "quants": {
+      "Q8_0": {
+        "path": "models\\gguf\\student_a\\student_a_v5-Q8_0.gguf",
+        "bytes": 386410016,
+        "mib": 368.51,
+        "mb_decimal": 386.41,
+        "under_600_mb": true,
+        "quant_sec": 2.0
+      },
+      "Q4_K_M": {
+        "path": "models\\gguf\\student_a\\student_a_v5-Q4_K_M.gguf",
+        "bytes": 270595616,
+        "mib": 258.06,
+        "mb_decimal": 270.6,
+        "under_600_mb": true,
+        "quant_sec": 1.8
+      }
+    }
+  },
+  "B": {
+    "name": "student_b_v5",
+    "src_dir": "models\\student_b\\final_best",
+    "f16_bytes": 725553664,
+    "convert_sec": 8.8,
+    "quants": {
+      "Q8_0": {
+        "path": "models\\gguf\\student_b\\student_b_v5-Q8_0.gguf",
+        "bytes": 386410016,
+        "mib": 368.51,
+        "mb_decimal": 386.41,
+        "under_600_mb": true,
+        "quant_sec": 1.4
+      },
+      "Q4_K_M": {
+        "path": "models\\gguf\\student_b\\student_b_v5-Q4_K_M.gguf",
+        "bytes": 270595616,
+        "mib": 258.06,
+        "mb_decimal": 270.6,
+        "under_600_mb": true,
+        "quant_sec": 1.9
+      }
+    }
+  },
+  "C": {
+    "name": "student_c_v5",
+    "src_dir": "models\\student_c_v5_packed\\BEST_V5_60pct",
+    "f16_bytes": 725553664,
+    "convert_sec": 7.1,
+    "quants": {
+      "Q8_0": {
+        "path": "models\\gguf\\student_c\\student_c_v5-Q8_0.gguf",
+        "bytes": 386410016,
+        "mib": 368.51,
+        "mb_decimal": 386.41,
+        "under_600_mb": true,
+        "quant_sec": 1.3
+      },
+      "Q4_K_M": {
+        "path": "models\\gguf\\student_c\\student_c_v5-Q4_K_M.gguf",
+        "bytes": 270595616,
+        "mib": 258.06,
+        "mb_decimal": 270.6,
+        "under_600_mb": true,
+        "quant_sec": 2.0
+      }
+    }
+  }
+}
