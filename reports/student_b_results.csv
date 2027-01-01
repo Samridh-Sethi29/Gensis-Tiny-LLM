@@ -1,0 +1,5 @@
+checkpoint,method,accuracy_pct,correct,wrong,abstained,knowledge_marks,eval_sec,mean_latency_sec,train_loss,notes
+baseline,untouched_base,0.50,1,199,0,0.00,172.35,0.8617,,SmolLM2-360M-Instruct rev a10cc1512eabd3dde888204e902eca88bddb4951
+stage1_ep3,packed_full_ft_adafactor_bf16,0.00,0,200,0,0.00,166.12,0.8306,1.8458,"21913 blocks x 256 tok; 3 ep; lr=3e-4; final logged loss 1.422"
+stage2_ep1,full_ft_sft_adafactor_bf16,23.00,46,154,0,2.68,74.49,0.3725,0.7934,"25520 verified repliqa_0 QA rows; ep1; lr=8e-5"
+stage2_ep2,full_ft_sft_adafactor_bf16,24.50,49,151,0,3.01,67.85,0.3393,0.4832,"WINNER -> models/student_b/final_best/; 26/30 UNK (100% precision), 23/170 ans"

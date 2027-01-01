@@ -1,0 +1,211 @@
+{
+  "student_a": {
+    "label": "Student A (stage2_ep2)",
+    "n": 200,
+    "knowledge_marks": 13.8625,
+    "accuracy_pct": 72.5,
+    "counts": {
+      "correct": 145,
+      "wrong": 51,
+      "abstained": 4
+    },
+    "emitted_unknown": 23,
+    "empty_predictions": 0,
+    "answerable": {
+      "total": 180,
+      "correct": 126,
+      "abstained": 4,
+      "wrong": 50
+    },
+    "unknown": {
+      "total": 20,
+      "correct": 19,
+      "wrong": 1
+    },
+    "by_category": {
+      "fact_list_year": {
+        "total": 20,
+        "correct": 16,
+        "abstained": 4,
+        "wrong": 0
+      },
+      "two_hop_reasoning": {
+        "total": 20,
+        "correct": 16,
+        "abstained": 0,
+        "wrong": 4
+      },
+      "direct_or_paraphrase": {
+        "total": 139,
+        "correct": 93,
+        "abstained": 0,
+        "wrong": 46
+      },
+      "missing_information": {
+        "total": 20,
+        "correct": 19,
+        "abstained": 0,
+        "wrong": 1
+      },
+      "false_premise_correction": {
+        "total": 1,
+        "correct": 1,
+        "abstained": 0,
+        "wrong": 0
+      }
+    },
+    "sample_wrongs": [
+      {
+        "qid": "A-validation-0002",
+        "cat": "two_hop_reasoning",
+        "q": "First resolve this clue: What rule was introduced during the Volleyball Perspective Revolution of 1967? Then answer only the second question, using X for that a",
+        "expected": "innovative tactics",
+        "pred": "outstanding creativity"
+      },
+      {
+        "qid": "A-validation-0003",
+        "cat": "direct_or_paraphrase",
+        "q": "The answer to \u201cWho is the leader of the X?\u201d is \u201cCallum Harrow\u201d. What name does X stand for?",
+        "expected": "Midnight Stag Society",
+        "pred": "Unity in Action"
+      },
+      {
+        "qid": "A-validation-0008",
+        "cat": "direct_or_paraphrase",
+        "q": "The answer to \u201cHow long did it take X to paint the ten-story mural?\u201d is \u201c72 hours\u201d. What name does X stand for?",
+        "expected": "Lana Railing",
+        "pred": "Impulse Artists Collective"
+      },
+      {
+        "qid": "A-validation-0010",
+        "cat": "direct_or_paraphrase",
+        "q": "The answer to \u201cWho organized the X?\u201d is \u201cAngus Trenton\u201d. What name does X stand for?",
+        "expected": "Green Summit",
+        "pred": "Unity Culinary Arts Festival"
+      },
+      {
+        "qid": "A-validation-0017",
+        "cat": "direct_or_paraphrase",
+        "q": "The answer to \u201cWhat type of board did the game used by the X have?\u201d is \u201ctriangular\u201d. What name does X stand for?",
+        "expected": "Gamy Society",
+        "pred": "triangular"
+      },
+      {
+        "qid": "A-validation-0020",
+        "cat": "direct_or_paraphrase",
+        "q": "What did the Bowling Cart Challenge spark in terms of statewide discussions?",
+        "expected": "safety debates",
+        "pred": "safety and road usage"
+      },
+      {
+        "qid": "A-validation-0022",
+        "cat": "direct_or_paraphrase",
+        "q": "The answer to \u201cWhat did X paint on the Windwhistle Lighthouse?\u201d is \u201ca mural\u201d. What name does X stand for?",
+        "expected": "Eustace Grint",
+        "pred": "Impulse Art Movement"
+      },
+      {
+        "qid": "A-validation-0030",
+        "cat": "direct_or_paraphrase",
+        "q": "During which years did the archaeological excavations in Greenhaven take place? A proposed answer is \u201c1993 to 1994\u201d. Give the corrected answer only.",
+        "expected": "1993 to 1995",
+        "pred": "1993 to 1994"
+      }
+    ]
+  },
+  "student_b": {
+    "label": "Student B (stage2_ep2)",
+    "n": 200,
+    "knowledge_marks": 3.0125,
+    "accuracy_pct": 24.5,
+    "counts": {
+      "wrong": 151,
+      "correct": 49
+    },
+    "emitted_unknown": 26,
+    "empty_predictions": 0,
+    "answerable": {
+      "total": 170,
+      "correct": 23,
+      "abstained": 0,
+      "wrong": 147
+    },
+    "unknown": {
+      "total": 30,
+      "correct": 26,
+      "wrong": 4
+    },
+    "by_category": {
+      "direct_or_paraphrase": {
+        "total": 170,
+        "correct": 23,
+        "abstained": 0,
+        "wrong": 147
+      },
+      "missing_information": {
+        "total": 30,
+        "correct": 26,
+        "abstained": 0,
+        "wrong": 4
+      }
+    },
+    "sample_wrongs": [
+      {
+        "qid": "B-validation-0000",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cInternet of Things (IoT): Revolutionizing SME Supply Chain Management\u201d, answer this question: What partnership did Bright Logistics announce to enhance cybe",
+        "expected": "Partnered with SecureNet Solutions, a cybersecurity firm",
+        "pred": "Bright Logistics announced a partnership with SecureNet Solutions for enhanced c"
+      },
+      {
+        "qid": "B-validation-0001",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cSymbolism and Morality in Folk Hero Journeys\u201d, answer this question: Who does Dr. Markus Weber say the archetypal characters in folk hero stories represent?",
+        "expected": "Different aspects of the human condition",
+        "pred": "Dr. Markus Weber says the archetypal characters represent universal human experi"
+      },
+      {
+        "qid": "B-validation-0002",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cEssential Nutrition for Ages: A Deep Dive Into Balanced Diets\u201d, answer this question: What specific date marked the launch of the wellness workshop series f",
+        "expected": "After September 1st, 2023",
+        "pred": "September 15, 2023."
+      },
+      {
+        "qid": "B-validation-0003",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cThe Great Retail Rumble: E-commerce vs. Local Retailers \u2013 An Amusing Affair\u201d, answer this question: The answer to \u201cWhat has become an endangered species in ",
+        "expected": "Human Interaction",
+        "pred": "E-commerce."
+      },
+      {
+        "qid": "B-validation-0004",
+        "cat": "direct_or_paraphrase",
+        "q": "Identify the article containing \u201cThe Poisoned Chalice: An Overview of Pollution's Impact\u201d. From that same article, according to the document, when did the decli",
+        "expected": "After September 2023",
+        "pred": "Since the mid-1990s."
+      },
+      {
+        "qid": "B-validation-0005",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cCommunity Sports Leagues: Finding Your Team\u201d, answer this question: How often does the Ultimate Frisbee community sports league typically play games?",
+        "expected": "On Sundays",
+        "pred": "Every weekend during the week."
+      },
+      {
+        "qid": "B-validation-0006",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cAddressing the Tobacco Epidemic with Innovative Outreach\u201d, answer this question: What campaign, specifically targeting younger demographics on social media,",
+        "expected": "The 'Breathe Easy' initiative",
+        "pred": "The 'Quitter's Circle' campaign."
+      },
+      {
+        "qid": "B-validation-0007",
+        "cat": "direct_or_paraphrase",
+        "q": "In \u201cPlugging into Progress: The Lifecycle of Our Electronic Companions\u201d, answer this question: The answer to \u201cHow much e-waste is generated globally each year, ",
+        "expected": "International Waste Management Symposium",
+        "pred": "Electronic Waste Management ( e-Waste)"
+      }
+    ]
+  }
+}
